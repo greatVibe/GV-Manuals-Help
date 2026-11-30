@@ -390,8 +390,11 @@ you intend the organisation to read.
 
 ## Use the terminal version
 
-Select **Open terminal** to switch to the terminal version on a node with the
-Brain Talk utility installed. This clears the visible browser conversation first.
+Select **Terminal** where it is offered in a node-routed view with the
+Brain Talk utility available. Opening it closes a modal Brain Talk view.
+An embedded conversation and its draft remain; opening Terminal does not
+clear the conversation or stop its work.
+
 The terminal's input and history controls belong to the terminal app, so
 they differ from the browser view above. Type **/help** for its controls.
 

@@ -151,3 +151,8 @@ instructions. Candidate capability text is conditional on actual availability;
 matching browser, brain and node behaviour must be verified before publication.
 
 Examples use neutral review-node and build-node labels, not real hosts.
+
+# 2026-11-30 — Terminal control correction
+Use the exact Terminal label. The control is offered only in a node-routed
+view with the utility available. Opening it closes a modal; an embedded
+conversation and draft remain. Do not invent a clear or stop action.
