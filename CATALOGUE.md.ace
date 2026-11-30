@@ -83,3 +83,6 @@ Rewrite-only from reviewed product behaviour. New prose contains no private
 source locations, service routes, live identifiers, credentials or deployment
 instructions. Candidate capability text is conditional on actual availability;
 matching browser, brain and node behaviour must be verified before publication.
+
+# Final catalogue scope correction
+The independent organisation picker supersedes the historical node-selection restriction. State current membership plus hosted/running eligibility and preserve dashboard-node selection. Keep the dated14November history as history.
