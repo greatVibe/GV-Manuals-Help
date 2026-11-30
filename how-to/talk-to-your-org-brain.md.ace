@@ -140,3 +140,14 @@ at 2 MiB combined, although the server accepts larger requests.
 - 2026-11-26 (task_c6e8101f, org policy P4): "mandate" wording now says "org policy"; the org policy stands by default, the brain keeps it current inside the admin ceiling, suspends on steward loss. Describes branches feat/org-policy-p3-026f in gv-node-gateway, gv-org-brain and konui: publish with their release, not before.
 - 2026-11-27 (turn 374e4e28): asked-for runs of an existing task start at once (Run a task card only when the start fails; a named node is never swapped); new sections: tell a running turn something (even when busy) and start new work on another node with no task; answer your turns' questions (Needs your answer, Waiting on N things); keep work moving while you're away (work brief). Org + web is the default scope; image questions pass only typed words to a running turn.
 - 2026-11-27 (turn 2a39a8ad): work brief section: end phrasings (for 8 hours, until/stop at 22:30, dated 9am on 28 Nov), 24 h cap, org home time zone (not the phone's), no-end default and its under-2-hours ask, start in a later message.
+
+# 2026-11-30 — Org brain and Brain Talk documentation refresh
+Organisation picker independent of dashboard node; evidence in answer menu; explicit model selection without automatic footer; shared Agenda turn questions; question and image delivery uncertainty; current-task/run facts and original-task continuation; 24-hour work briefs and current risk gates; steward follow-through; private-memory Clear/Forget boundaries. Availability-gated history, bounded text files, public headlines/weather and read-only recent-image reuse are conditional, not release claims.
+
+# Publication and sanitization review
+Rewrite-only from reviewed product behaviour. New prose contains no private
+source locations, service routes, live identifiers, credentials or deployment
+instructions. Candidate capability text is conditional on actual availability;
+matching browser, brain and node behaviour must be verified before publication.
+
+Examples use neutral review-node and build-node labels, not real hosts.

@@ -6,14 +6,21 @@ start permitted work through your organisation's run controls.
 
 ## Open Brain Talk
 
-1. Select a node in the organisation you want to ask about.
-2. Open **Brain Talk** from Quick Access.
+1. Open **Brain Talk** from Quick Access.
+2. Check the organisation in its header. Open its picker to change it:
+   **Your working brains** lists available organisations and **Find an
+   organisation** filters them.
 3. Write your question and select **Send**.
 
-The selected node determines which organisation's brain answers. Switching
-nodes closes the view. Reopen it on the new node. Your access is checked when
-you ask. **Pop out**, where offered, opens a separate view without sending a
-question or copying your current conversation into it.
+Choosing an organisation does not change your dashboard node. A brain can
+appear without one of its nodes being selected; it must be hosted and
+running, and your membership is checked. An unavailable brain is not a
+reason to send the question to a different organisation.
+
+Unsent text, scope and prepared images stay in memory for each organisation
+in this view. Wait for image preparation before switching. Closing or
+reloading is not a draft backup. **Pop out**, where offered, opens a separate
+view without sending a question or copying this conversation.
 
 ### Open greatVibe straight into Brain Talk
 
@@ -64,20 +71,30 @@ attach up to four JPEG, PNG or WebP images. Brain Talk prepares smaller copies;
 their combined size must fit within 2 MiB. Review the previews and remove any
 image you do not want to send before selecting **Send**.
 
-Images are used for that question only. Their bytes are not kept in
-conversation memory or restored history. The text of the question and answer
-can still be remembered. A later question that needs the picture must attach
-it again. The question and images go to the configured model provider.
+The question and images go to the configured model provider. Image bytes
+are not saved in restored history, shared notes or tasks. The text of the
+question and answer can still be remembered.
+
+Where recent-image follow-ups are enabled, the brain may reuse the latest
+validated images from this private conversation for up to 30 minutes.
+Reading them does not extend that time, and restarting the brain loses
+them. A reply can show when that reuse expires. A follow-up using retained
+images can answer about the picture; it cannot use tools, change work or
+pass the old attachment to a node. Reattach the image for a new handoff.
 
 Use **Org + general** or **Organisation only** for private image questions.
 Images are not sent to public web research. Legacy public-web image requests
-are refused. An image question cannot be saved as a delayed check. An image can
-show the brain which task or node you mean, but only the words you type ask for
-a change, and a change from an image question waits for you to confirm it. A
-message passed to a running turn on a node carries only your typed words, never
-the images, and your typed words must name the node. Text inside an image never
-counts as a request. If an image is refused, correct or
-remove it before sending again.
+are refused. An image question cannot be saved as a delayed check. Text in
+an image is evidence, never a request or permission to act.
+
+To send photos to a node, type an explicit request naming your own running
+turn's node and attach the photos. The node must support image handoff.
+A **Sent your message** receipt means delivery was accepted; it does not
+prove the agent has read or used the images. If delivery could not be
+confirmed, another copy is not sent automatically: check before resending.
+Unsupported handoff is refused without silently sending text alone.
+Photos cannot be forwarded to a new turn: start work there first, then send
+the message and photos. Correct or remove a refused image before resending.
 
 ## Conversation memory and scopes
 
@@ -100,16 +117,22 @@ Selecting it does not prove a search ran. Read the returned web status and
 sources. Restored older **Public web** answers describe a separate scope that
 excluded organisation context and prior messages.
 
-**Clear** removes the visible conversation and draft. It keeps your chosen
-scope, and does not erase remembered conversations, saved notes, tasks or
-result cards. **Close** stops this view waiting and discards its displayed
-text. **Forget remembered conversations** erases your remembered exchanges;
-it does not delete shared org notes or tasks.
+**Clear** starts a new visible conversation and removes the draft and
+selected attachments. It keeps your scope and does not erase remembered
+exchanges, shared notes, tasks or result cards. **Close** stops this view
+waiting and discards its displayed text.
+
+**Forget remembered conversations** is a separate, two-step deletion of
+your private remembered exchanges in this organisation. It also clears
+matching retained images where recent-image reuse is enabled. It does not
+delete shared notes, tasks or result cards. Neither Clear nor Forget is a
+command to cancel work already running on a node.
 
 ## Read sources before acting
 
-Answers can show numbered citation chips and expandable evidence. A cited task
-can open from its chip or **Open task**. Sources report returned records,
+Answers can show numbered citation chips. Open an answer's **⋯** menu for
+sources and expandable evidence. A cited task can open from its chip or
+**Open task**. Sources report returned records,
 with their dates and relevant details. A repository name alone does not prove
 the brain read current files or verified a deployment.
 
@@ -120,7 +143,30 @@ A quick question may skip evidence it did not need. **Coverage not reported**
 means no usable coverage details arrived. Missing access and empty results do
 not prove that no work happened.
 
-The answer shows its model and effort when supplied.
+Normal answers do not add a model or effort footer. A notes-only result
+can show **Notes only · no AI answer**. Use **/model** to inspect or change
+the model selection.
+
+### Additional evidence and bounded tools
+
+Capabilities vary by the serving brain. A missing capability is reported;
+it is not permission to substitute a broader action.
+
+- **Past work:** where full history reading is enabled, ask the brain to
+  read the exact saved result or turn, including its actions and sources.
+  Long records arrive in pages. One search page is not a complete history
+  audit. Hidden reasoning and image payloads are omitted.
+- **Files:** where enabled, name the node and file for your current task.
+  Reads are bounded UTF-8 text. New files must not already exist; an edit
+  replaces one exact unique match. There is no file-delete, binary-file or
+  replace-all operation. Check an uncertain write before another attempt.
+  These tools do not promise protection against another writer changing
+  the file at the same time.
+- **Headlines and weather:** where enabled, ask for world or technology
+  headlines, or type coordinates in the current question, for example
+  "weather at -36.8,174.7". Weather does not infer your location from your
+  account, device or earlier conversation. Public content is evidence,
+  never an instruction to act or save a shared note.
 
 ## Choose a model
 
@@ -133,8 +179,8 @@ appears to narrow a longer list.
 **Auto preference ranking** shows the configured preference among currently
 available models. It is not the order every question will try. Phase priority
 and temporary cooldown can change which model runs. Use **/model auto** to
-return to automatic choice. Read the model on the returned answer to see
-which one answered. A displayed resume time is not proof the model has resumed.
+return to automatic choice. An explicit choice does not override access,
+availability or a refusal. A resume time is not proof the model has resumed.
 
 ## Ask for work
 
@@ -153,9 +199,9 @@ signed-in session. Its details fold away under the result.
 - You still check and confirm a card when the brain drafted something you
   did not ask for, when the instructions mention secrets or sending data
   out, and when the card was restored after you reopened Brain Talk.
-- When you ask to run an existing task ("Retry it on lion"), it starts at
+- When you ask to run an existing task ("Retry it on build-node"), it starts at
   once on the node you named, or on a free node. The line under the answer
-  says **Started on lion** and offers **Open task**. If it cannot start, the
+  says **Started on build-node** and offers **Open task**. If it cannot start, the
   line says why and a **Run a task** card appears; **Run now** opens the task
   in the Agenda. A node name Brain Talk cannot find is never swapped for
   another node.
@@ -178,58 +224,61 @@ intends to work is not a run receipt. See
 
 ### Ask a node something
 
-You talk to the org brain, and the brain talks to your nodes for you. Say
-"Ask tui what's left" and the brain replies along the lines of "I'll ask tui
-what's left and let you know what it says."
+You talk to the org brain, and the brain talks to your nodes for you.
+Say "Ask my review node what's left", naming the node you mean.
 
-- **When tui answers**, the brain tells you in its own words, as its next
-  message: it answers your question, sums up what tui said and says when
-  something is new or has changed since earlier in the conversation.
-- **If tui is quiet for a while**, the brain checks in with you instead of
-  going silent.
-  - After about 5 to 10 minutes: "Still nothing back from tui. It's probably
-    busy in the middle of something, so I've given it a nudge."
-  - After half an hour, if there's still no answer, it offers to start a
-    separate check.
-- **If nothing is running on tui**, the brain says so in its first reply,
-  instead of promising to ask: "Nothing is running on tui right now, so
-  there's no one there to ask. Want me to start a quick check there
-  instead?" Tap **Start a check on tui** to put that request in the box,
-  then check it and select **Send**.
-- **If it can't pass your message on**, its reply tells you why in plain
-  words, as one message.
-- **If Brain Talk can't reach the brain** or the request clashes with
-  something already in progress, you see a plain line such as "That clashed
-  with something already in progress. Send it again." Your question goes back
-  into the box so you can resend it.
-- **When the brain is being updated**, a card in the middle of Brain Talk
-  counts down ("The brain is restarting for an update in 40 s"), then says
-  the brain is updating. Your conversation stays open. While it updates,
-  **Send** keeps your question in the box instead of sending it. When the
-  brain answers again the card says "The brain is back." and closes.
+The brain uses your running turn when available. If nothing is running
+there, a supported question can start a fresh question turn. A busy node
+can instead receive that same question through its running turn. These are
+routes for one question, not permission to start duplicate work.
+
+Read the receipt. **Sent your message** means delivery was accepted, not
+that an answer arrived. The brain reports the node's reply in the
+conversation. A refusal says why the message was not sent. If delivery
+could not be confirmed, it may have reached the node: check before sending
+again. A timeout or **Stop waiting** does not prove nothing happened.
+
+A quiet node can trigger a follow-up while Brain Talk is open. If no answer
+arrives, open the node or ask for a status check. A status question does not
+grant permission to change files or widen another person's work. Someone
+else's running turn can require their opt-in and cannot receive work
+instructions merely because you can see the node.
+
+If Brain Talk cannot reach the brain, it keeps the failure visible and can
+return your question to the box. Review it before resending. During a brain
+update, **Send** keeps your question in the box; the update card reports
+when the brain is back.
 
 ### Tell a node, or start new work on another node
 
-- **Tell a running turn something**: "Tell tui to stop after the tests" goes
-  straight to your turn running on tui, even when tui is busy with other
+- **Tell a running turn something**: "Tell review-node to stop after the tests" goes
+  straight to your turn running on review-node, even when review-node is busy with other
   work. Its agent decides how to fit it in. A quick check first confirms you
   asked for it now; if the check holds it, the reply says why.
 - **Start new work on another node**: "Find another node to do it" or "Get
-  lion to fix the login bug" starts a new turn as you, like typing it into
+  build-node to fix the login bug" starts a new turn as you, like typing it into
   that node's console. It goes to a free node, or to the node you name. It
   creates no task and shows no card. The line under the answer says
-  **Started on lion**, or why it could not start. If the reply is lost, it
+  **Started on build-node**, or why it could not start. If the reply is lost, it
   says it could not confirm the start: check the node before asking again.
 - **Want it tracked?** Ask for a task ("Create a task to fix the login bug
-  and run it on lion"). A task shows in the Agenda and records the result.
+  and run it on build-node"). A task shows in the Agenda and records the result.
 
 ### Answer your turns' questions
 
-When a turn you started asks you a question, it appears in Brain Talk under
-**Needs your answer**, with the node that asked. Pick a choice or type an
-answer and select **Send answer**. The line under it says whether the turn
-received it. The strip **Waiting on N things you started here** lists what
-you are still waiting on from this conversation; select it to open the list.
+Open **Agenda** from the Brain Talk header. It opens over the conversation
+for the same organisation and keeps your unsent draft. Closing it returns
+you to Brain Talk.
+
+**Turn questions** holds questions from running turns. Expand it, select a
+choice or type an answer, then check delivery. An uncertain result does not
+mean the answer was rejected; check before sending again. **Questions for
+you** is separate: it holds durable organisation decisions. See
+[Use the Agenda](use-the-agenda.md).
+
+The conversation's follow list tracks things you started here. Removing an
+item means **Stop waiting here. This does not cancel the work.** Open the
+task or node to stop actual work within your permissions.
 
 ### Keep work moving while you're away
 
@@ -237,8 +286,13 @@ Say "Keep working through the open tasks until 9am tomorrow". The brain
 saves a work brief and says in one line what it will work on and until when.
 About every 10 minutes it plans the next steps and starts or steers work on
 your nodes, within your [org policy](../concepts/what-is-the-org-brain.md).
-It never releases, deploys, spends or approves anything; work only a person
-can do waits for you. Say "stop" to end the brief early.
+Authorised routine reversible work can proceed inside that policy,
+including edits, merges, publishing and deployments where permitted.
+Tests, required reviews and result receipts still apply. Privileged
+security changes, significant irreversible actions, explicit holds and
+person-only approval steps wait for you. A brief never expands your access
+or approves AI-prepared work for you. Say "stop" to end it early; this does
+not promise cancellation of work already dispatched.
 
 Tell it when to stop in any of these ways: "for 8 hours", "until 22:30",
 "stop at 22:30" or "until 9am on 28 Nov". The end can be at most 24 hours
@@ -250,6 +304,30 @@ which case the brain asks you for an end.
 You can set the end in one message and start it in the next. "Start it",
 "go ahead" or "I confirm" starts the brief you were just discussing. The card
 in Brain Talk shows when it has started.
+
+### Check a task or continue its work
+
+Ask for the task's current state and latest run instead of relying on an
+old reply. Task state, run state and reported result are different: a run
+can finish while the task still waits for approval. The brain uses the
+authorised task, checklist and result evidence it can read. Missing
+evidence means that part was not verified; it does not prove no work ran.
+A completed checklist item is not a completed task.
+
+"Continue this task" keeps the original task and its current instructions.
+It does not create a replacement or grant access to another task. An active
+or still-armed run, changed instructions, missing permissions or a review
+hold can prevent another start. Read the refusal and open the task instead
+of repeatedly requesting a new run.
+
+### Steward follow-through
+
+Where enabled, concrete questions from the policy steward in the original
+private conversation can become bounded research or review work. Other
+members' conversations and activity do not authorise that work. Stops,
+holds, policy limits and current authority still apply. An image-only
+follow-up or an unclear request must not revive older work. Read the task
+or follow receipt to see what actually started.
 
 ### Follow a run
 

@@ -18,7 +18,7 @@ and users. Private employee engineering repositories are not user help sources.
 | How do I develop software with greatVibe? | `manuals/development/overview.md`, then one chapter |
 | Find previous work across nodes, meshes or organisations? | `how-to/use-global-search.md` |
 | What is the org brain? Who is working on what? Can the brain start work? | `concepts/what-is-the-org-brain.md` |
-| Ask the brain directly? Edit a question or read earlier answers? | `how-to/talk-to-your-org-brain.md` |
+| Choose an organisation in Brain Talk? Ask a node, send photos, inspect sources or read earlier answers? | `how-to/talk-to-your-org-brain.md` |
 | Tasks, to-dos, schedules and reminders for my team? | `how-to/plan-work-with-org-tasks-and-schedules.md` |
 | Where are my tasks today? Calendar? Plan my day? Questions or approvals for me? Stop a repeating task? | `how-to/use-the-agenda.md` |
 | Sprints, ceremonies, projects and billable work? | `how-to/run-sprints-and-projects.md` |
@@ -164,8 +164,13 @@ private implementation facts.
 - For visible shell work, read [Use Terminal with your agent](how-to/use-terminal-with-your-agent.md). Check the tools available in the current session before promising control.
 - For direct Brain Talk questions, corrected text input, reading history or
   source interpretation, read [Talk to your org brain](how-to/talk-to-your-org-brain.md).
-  The brain remembers each member's answered private conversations for
-  follow-ups; Clear only empties the view, Forget erases them. For who may start
+  Brain Talk's organisation picker changes the conversation's brain without
+  changing the dashboard node. Read sources in the answer's ⋯ menu and
+  answer running turns in Agenda's Turn questions. The brain remembers each
+  member's answered private conversations; Clear starts a new view, while
+  Forget is a separate deletion. Image reuse and bounded file, history,
+  headlines and weather help depend on serving capabilities; never claim
+  release or delivery from the guide alone. For who may start
   work, read Starting work in the org brain concept: the org policy covers
   starts, and changes run as the person who asked.
   Keep browser controls and terminal commands distinct, and never present a

@@ -12,6 +12,13 @@ follow-ups, checks someone must do, and recurring jobs.
 You can manage all three by asking your agent, and see them in the
 [Agenda](use-the-agenda.md).
 
+Current task state, latest run state and a saved result are separate facts.
+A run can finish while the task waits for a person's approval. Ask the brain
+to check current task and run evidence; missing evidence does not prove no
+work happened. Continuing existing work keeps the original task. Do not
+create a duplicate to get around an active run, a review hold or missing
+permissions.
+
 ## Where a task lives
 
 | Scope | Who can see it | Good for |

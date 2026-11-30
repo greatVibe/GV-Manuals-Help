@@ -32,17 +32,20 @@ own note, so it stays current instead of piling up copies. You cannot
 overwrite someone else's note.
 
 Running-work summaries are short: what a turn is about and which files or
-resources it touches. Full transcripts and tool output are not kept. This
-awareness covers work running now and recently finished, not a permanent
-history; use [search](../how-to/use-global-search.md) to find older result
-cards.
+resources it touches. The live-work summary is not a full transcript or a permanent
+history. Authorised past-work reading, where enabled, is separate; use
+[search](../how-to/use-global-search.md) to find older result cards.
+Missing history or an empty live board does not prove no work happened.
 
 ## Asking questions
 
 You can ask directly in [Brain Talk](../how-to/talk-to-your-org-brain.md), or
 ask your agent to consult the brain. Brain Talk remembers your answered
 private conversations for follow-up questions; other members do not see
-them, and **Forget remembered conversations** erases them.
+them, and **Forget remembered conversations** erases them. In Brain Talk,
+choose the organisation in its header without changing your dashboard node.
+Only your available, running brains can answer. Agent tools remain scoped
+to the organisation of the node where the agent is working.
 
 Ask your agent in plain words:
 
@@ -81,7 +84,7 @@ one mesh, node, repository or person for up to 30 days.
 - **Under the org policy.** Every organisation's brain starts with an org
   policy, so you do not have to write one. By default the organisation
   owner is its steward, and the brain may start every kind of AI work
-  (never release or deploy) on any node the steward can use, keep the task
+  within the policy's allowed kinds on nodes the steward can use, keep the task
   list tidy, and settle routine choices. There are no limits and no expiry.
   Runs execute as the steward. Node settings still apply, and the policy
   never approves AI-prepared work for a person. An owner or admin can
@@ -112,6 +115,10 @@ one mesh, node, repository or person for up to 30 days.
   gives the brain a work brief: it plans about every 10 minutes and starts
   or steers work within the policy until then, leaving person-only work for
   you. See [Keep work moving while you're away](../how-to/talk-to-your-org-brain.md#keep-work-moving-while-youre-away).
+- **Steward follow-through.** Where enabled, concrete requests in the
+  steward's own private conversation can become bounded research or review
+  work. Other people's activity is not an instruction. Stops, holds and
+  current authority still apply.
 - **Otherwise it proposes.** Work outside the policy, or a change you did
   not ask for, comes back as a card for you to check and confirm.
 
@@ -154,9 +161,17 @@ they happen. It only shows calls the agent actually made.
 - Running-work summaries are shared across your organisation: anyone in it
   can ask what is being worked on. Keep sensitive details out of prompts you
   would not want summarised to your team.
-- Your brain is private to your organisation. A question, note or task from
-  a node goes to the brain of the organisation that owns that node, so nodes
-  of other organisations never reach yours, even through a trusted mesh.
+- Your brain is private to your organisation. Brain Talk checks membership
+  in the organisation you select. Agent tools use the organisation that owns
+  their node; a trusted connection does not grant another organisation's
+  brain access.
+- Private conversation memory is separate from shared notes. Routine replies
+  do not automatically become shared work notes. Save a note explicitly
+  when the organisation should retain it.
+- Images are not restored as conversation history. Where recent-image reuse
+  is enabled, private follow-ups cannot start work or pass the old attachment
+  to another node. Clear and Forget are different; see
+  [the Brain Talk guide](../how-to/talk-to-your-org-brain.md#conversation-memory-and-scopes).
 - If your organisation has no brain yet, your agent says so instead of
   guessing. Owners and admins can start one from the Org brain tab.
 

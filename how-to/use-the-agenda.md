@@ -34,6 +34,7 @@ refresh it. A cached sample can lead to a later follow-up check.
 
 | Section | What it shows |
 | --- | --- |
+| Turn questions | Questions from running turns in this organisation. Expand to choose or type an answer, then check delivery; an uncertain result needs checking before another send. |
 | Questions for you | Decisions an agent asked you to make, with who it works for and why. Answer each with one tap. |
 | Approvals for you | AI-prepared work waiting for a person: **Approve**, or **Decline** then **Confirm decline** (declining cancels the task and drops the draft). |
 | Org | One named button per organisation with an org brain, shown when there is more than one; the selected one is highlighted. |
@@ -105,6 +106,12 @@ run lists the policy version it used. See
 Task details put **Run task** and **Progress** before expandable details and
 **More actions**. Opening a task from Brain Talk brings the task above that
 conversation; closing it returns you to Brain Talk.
+
+The **Agenda** button in Brain Talk opens this panel for the conversation's
+selected organisation. It keeps the conversation and unsent draft beneath
+it; closing returns you there. **Turn questions** is separate from durable
+**Questions for you** and task approvals. Answering a turn question does
+not approve a task result.
 
 ### Complete and the completion record
 

@@ -57,3 +57,12 @@ repositories, release numbers or internal ids.
 - 2026-11-27: org policy is on from the start (owner steward, every kind, no limits, revoke stays revoked); questions go to the org brain first (friendly agent, via brain, 4 h default). Merge at release of the default policy and friendly agent branches.
 
 - 2026-11-26 (task_c6e8101f, org policy P4): "mandate" wording now says "org policy"; the org policy stands by default, the brain keeps it current inside the admin ceiling, suspends on steward loss. Describes branches feat/org-policy-p3-026f in gv-node-gateway, gv-org-brain and konui: publish with their release, not before.
+
+# 2026-11-30 — Org brain and Brain Talk documentation refresh
+Keep node-scoped agent calls separate from Brain Talk organisation selection. Qualified idempotency, exact-read/page discipline, explicit shared notes, current task/run facts and terminal task finalisation with partial-failure receipts; managed runs retain their own reporting rules.
+
+# Publication and sanitization review
+Rewrite-only from reviewed product behaviour. New prose contains no private
+source locations, service routes, live identifiers, credentials or deployment
+instructions. Candidate capability text is conditional on actual availability;
+matching browser, brain and node behaviour must be verified before publication.

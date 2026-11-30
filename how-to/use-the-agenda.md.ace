@@ -52,3 +52,12 @@ proof. Keep this addition on the feature branch until matching rollout.
 - 2026-11-26: Stop repeating (Agenda, second tap within 4 s) and a Brain Talk schedule delete (5 s with Stop) are named as two surfaces of the same end (cross-provider review D2).
 
 - 2026-11-26 (task_c6e8101f, org policy P4): "mandate" wording now says "org policy"; the org policy stands by default, the brain keeps it current inside the admin ceiling, suspends on steward loss. Describes branches feat/org-policy-p3-026f in gv-node-gateway, gv-org-brain and konui: publish with their release, not before.
+
+# 2026-11-30 — Org brain and Brain Talk documentation refresh
+Document shared Turn questions separately from durable Questions for you and task approval. Brain Talk opens Agenda for its selected organisation over the retained draft.
+
+# Publication and sanitization review
+Rewrite-only from reviewed product behaviour. New prose contains no private
+source locations, service routes, live identifiers, credentials or deployment
+instructions. Candidate capability text is conditional on actual availability;
+matching browser, brain and node behaviour must be verified before publication.
