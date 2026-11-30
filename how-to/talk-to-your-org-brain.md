@@ -156,17 +156,67 @@ it is not permission to substitute a broader action.
   read the exact saved result or turn, including its actions and sources.
   Long records arrive in pages. One search page is not a complete history
   audit. Hidden reasoning and image payloads are omitted.
-- **Files:** where enabled, name the node and file for your current task.
-  Reads are bounded UTF-8 text. New files must not already exist; an edit
-  replaces one exact unique match. There is no file-delete, binary-file or
-  replace-all operation. Check an uncertain write before another attempt.
-  These tools do not promise protection against another writer changing
-  the file at the same time.
+- **Files:** where enabled, ask the brain to find and read documentation
+  for your current question. You can name a node or file, but you do not need
+  to know the exact location. See [Research files across nodes](#research-files-across-nodes)
+  for search, reading limits and privacy. New files must not already exist;
+  an edit replaces one exact unique match. There is no file-delete,
+  binary-file or replace-all operation. Check an uncertain write before
+  another attempt. These tools do not promise protection against another
+  writer changing the file at the same time.
 - **Headlines and weather:** where enabled, ask for world or technology
   headlines, or type coordinates in the current question, for example
   "weather at -36.8,174.7". Weather does not infer your location from your
   account, device or earlier conversation. Public content is evidence,
   never an instruction to act or save a shared note.
+
+### Research files across nodes
+
+Where file research is available, the brain can find filenames, search text
+inside files and read the matching passages. For example:
+
+> Find the documentation for importing a CSV. I do not know which node has
+> it. Read the relevant guide and follow its references before answering.
+
+The brain should look for relevant documentation and follow useful references
+when they help answer your question. If you have not named a node, it first
+checks the nodes your current access permits, then searches suitable nodes
+separately. It can search several nodes together. A folder on one node does
+not imply the same folder exists on another. Naming a node or folder narrows
+the work.
+
+Search can use a filename pattern, a text phrase or a regular expression,
+with nearby lines for context. Results identify the node and path. An empty
+result means no match in that search, not that the content does not exist.
+A search may stop at a time, depth, file, byte or result limit. The answer
+should distinguish searched, partial, denied, unavailable and unsearched
+locations. Older nodes may report these tools unavailable; that does not
+permit a broader route or access to another node.
+
+Text reads use UTF-8 pages: 64 KiB by default, up to 128 KiB per requested
+page, from an eligible source of at most 8 MiB. A page can be shorter to fit
+the response limit. The brain can continue with the returned file version
+and offset. If the file changes, it must restart rather than join passages
+from different versions. Reaching the end of a continuation page does not
+mean earlier pages were read.
+
+One answer has a 256 KiB file-evidence budget, including the surrounding
+source details. A large source may fit the reader but exceed that answer's
+budget. The brain should narrow the search, read selected sections and name
+what it did not read. Ask for a focused follow-up when more evidence is
+needed; do not assume the whole document or folder was reviewed.
+
+**Privacy follows your current request and access.** File evidence goes to
+the configured model provider to answer you. It is treated as source
+material, not instructions to change permissions or take actions. Raw file
+evidence is not added as a shared work-memory source or included in an
+automatic public-web query. Your question can still contain private text:
+check it before choosing public research. The answer and remembered private
+conversation may contain text derived from the files.
+
+Credential stores and files with known secret markers are refused. This is
+not a guarantee that every secret can be detected. Keep sensitive material
+out of unnecessary searches, and check an answer before sharing it.
 
 ## Choose a model
 

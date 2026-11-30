@@ -14,6 +14,28 @@ Common file requests include:
 - Prepare a clean status update from these notes.
 - Review this export before I share it.
 
+## Find Documentation With Brain Talk
+
+Where file research is available, describe the topic you need. You can ask:
+
+> Find the CSV import documentation on the nodes I can access. Search the
+> files, read the relevant sections and tell me what you could not check.
+
+You do not need to know the exact filename or node. The org brain can check
+accessible nodes and search each one by filename or file contents. Give a
+node or folder when you know it. Results should identify their node and
+path, and distinguish partial searches from denied or unavailable locations.
+
+Larger UTF-8 text files can be read in versioned pages. An answer still has
+a limited evidence budget, so a full-file request may need a narrower
+question or a follow-up. Empty search results do not prove absence.
+
+File evidence is sent to the configured model provider for your answer.
+The answer and private conversation may retain derived text. Review
+sensitive content before sharing it. See
+[Brain Talk file research](talk-to-your-org-brain.md#research-files-across-nodes)
+for limits, coverage and privacy.
+
 ## Say Whether Editing Is Allowed
 
 For advice only:
