@@ -86,6 +86,12 @@ retained images or conversation text derived from them after its independence
 is checked. A request that still depends on the pictures keeps the image
 restrictions. An earlier photo does not give a later request permission to act.
 
+Where supported, a short typed follow-up can use a complete recent text task
+from the same private conversation. Image replies, relayed messages and
+incomplete text break that context. A fresh complete request does not depend
+on the length of an earlier reply. Each action still needs its own request
+and access checks; an image-derived offer cannot authorize a later “yes”.
+
 Use **Org + general** or **Organisation only** for private image questions.
 Images are not sent to public web research. Legacy public-web image requests
 are refused. An image question cannot be saved as a delayed check. Text in
