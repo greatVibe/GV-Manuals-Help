@@ -23,3 +23,6 @@ with files.
 
 # 2026-11-30 — Brain Talk research draft
 Add a concise user-facing discovery/research entry point linked to the detailed Brain Talk guide. Describe unknown-node searches under current access, text-read continuation, scoped coverage and private/provider boundaries; do not imply arbitrary binary/document conversion or whole-corpus reading. Preserve read-only/edit instructions. Draft publication waits for matching reader/search rollout and two independent authorization/privacy reviews. Rewrite-only from reviewed behavior; no internal paths, routes, identifiers or source excerpts.
+
+# 2026-12-01 — Repository discovery and result proof
+A repository name can help discover its directory, so users need not type an exact path. Distinguish an available tool from an observed returned file/search result, and a failed request check from a recorded denial. Link detailed limits rather than duplicate them. Preserve read-only/edit instructions, bounded coverage and provider privacy. Public rewrite-only, no deployment IDs or pending internal diagnostic claims; publication follows coordinator's matching release verification.

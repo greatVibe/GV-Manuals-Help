@@ -56,3 +56,6 @@ Rewrite-only from reviewed product behaviour. New prose contains no private
 source locations, service routes, live identifiers, credentials or deployment
 instructions. Candidate capability text is conditional on actual availability;
 matching browser, brain and node behaviour must be verified before publication.
+
+# 2026-12-01 — Image-independent request boundary
+Refine the retained-image restriction: replies using old images cannot start work; a separately checked current typed request can continue without old images or their derived private context where supported. Cross-link detailed Brain Talk rules. Browser org selection is independent of dashboard node; earlier node-isolation note is historical and is superseded by current guide privacy lines. No implementation routes, release pins or pending self-diagnostics claims.

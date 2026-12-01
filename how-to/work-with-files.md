@@ -23,8 +23,12 @@ Where file research is available, describe the topic you need. You can ask:
 
 You do not need to know the exact filename or node. The org brain can check
 accessible nodes and search each one by filename or file contents. Give a
-node or folder when you know it. Results should identify their node and
-path, and distinguish partial searches from denied or unavailable locations.
+node, repository or folder when you know it. A repository name can help the
+brain discover the directory without you typing its exact path. Results should
+identify their node and path, and distinguish partial searches from denied or
+unavailable locations. An unavailable request check is not proof that you
+denied access. The answer should rely on returned file or search results;
+a tool or repository being listed does not prove the files were checked.
 
 Larger UTF-8 text files can be read in versioned pages. An answer still has
 a limited evidence budget, so a full-file request may need a narrower

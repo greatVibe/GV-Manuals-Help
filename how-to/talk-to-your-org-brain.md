@@ -81,6 +81,10 @@ Reading them does not extend that time, and restarting the brain loses
 them. A reply can show when that reuse expires. A follow-up using retained
 images can answer about the picture; it cannot use tools, change work or
 pass the old attachment to a node. Reattach the image for a new handoff.
+Where supported, a separate current typed request can continue without the
+retained images or conversation text derived from them after its independence
+is checked. A request that still depends on the pictures keeps the image
+restrictions. An earlier photo does not give a later request permission to act.
 
 Use **Org + general** or **Organisation only** for private image questions.
 Images are not sent to public web research. Legacy public-web image requests
@@ -183,7 +187,9 @@ when they help answer your question. If you have not named a node, it first
 checks the nodes your current access permits, then searches suitable nodes
 separately. It can search several nodes together. A folder on one node does
 not imply the same folder exists on another. Naming a node or folder narrows
-the work.
+the work. You can also name a repository: the brain can discover its
+directory before searching, without asking you to supply the exact path.
+Discovery still depends on your current access.
 
 Search can use a filename pattern, a text phrase or a regular expression,
 with nearby lines for context. Results identify the node and path. An empty
@@ -191,7 +197,11 @@ result means no match in that search, not that the content does not exist.
 A search may stop at a time, depth, file, byte or result limit. The answer
 should distinguish searched, partial, denied, unavailable and unsearched
 locations. Older nodes may report these tools unavailable; that does not
-permit a broader route or access to another node.
+permit a broader route or access to another node. If the request check could
+not finish, that is unavailable coverage, not proof that you denied access.
+The brain should report the failed check without inventing a permission fix.
+A listed tool or repository does not prove it ran: file claims need returned
+file or search results.
 
 Text reads use UTF-8 pages: 64 KiB by default, up to 128 KiB per requested
 page, from an eligible source of at most 8 MiB. A page can be shorter to fit

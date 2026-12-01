@@ -169,8 +169,10 @@ they happen. It only shows calls the agent actually made.
   do not automatically become shared work notes. Save a note explicitly
   when the organisation should retain it.
 - Images are not restored as conversation history. Where recent-image reuse
-  is enabled, private follow-ups cannot start work or pass the old attachment
-  to another node. Clear and Forget are different; see
+  is enabled, a reply using retained images cannot start work or pass the old
+  attachment to another node. Where supported, a separate current typed
+  request can proceed after being checked independently of the old images
+  and conversation text derived from them. Clear and Forget are different; see
   [the Brain Talk guide](../how-to/talk-to-your-org-brain.md#conversation-memory-and-scopes).
 - If your organisation has no brain yet, your agent says so instead of
   guessing. Owners and admins can start one from the Org brain tab.
