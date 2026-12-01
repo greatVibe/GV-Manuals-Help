@@ -64,6 +64,11 @@ answers are on.
 Treat answers as a lead, not proof. Read the cited note or result card before
 you rely on it.
 
+For a recent file failure, ask why in the same Brain Talk conversation. Where
+available, short-lived diagnostics explain the observed check or result.
+Missing diagnostics are not proof that nothing happened. See
+[recent file diagnostics](../how-to/talk-to-your-org-brain.md#ask-why-a-file-request-failed).
+
 ## Recording what matters
 
 Ask your agent to record a note when a decision lands or a finding would save

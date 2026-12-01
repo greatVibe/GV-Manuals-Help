@@ -26,3 +26,5 @@ Add a concise user-facing discovery/research entry point linked to the detailed 
 
 # 2026-12-01 — Repository discovery and result proof
 A repository name can help discover its directory, so users need not type an exact path. Distinguish an available tool from an observed returned file/search result, and a failed request check from a recorded denial. Link detailed limits rather than duplicate them. Preserve read-only/edit instructions, bounded coverage and provider privacy. Public rewrite-only, no deployment IDs or pending internal diagnostic claims; publication follows coordinator's matching release verification.
+
+2026-12-01 private failure explanation: add rewrite-only public guidance for same-conversation recent file-operation diagnostics. No internal storage/routes/pins or raw content in prose. Explain five-minute expiry, missing evidence, operation result versus task/browser success, and Forget scope without promising cancellation of already-sent work. Verify final release before publication.

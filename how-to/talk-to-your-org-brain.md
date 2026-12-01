@@ -234,6 +234,20 @@ Credential stores and files with known secret markers are refused. This is
 not a guarantee that every secret can be detected. Keep sensitive material
 out of unnecessary searches, and check an answer before sharing it.
 
+### Ask why a file request failed
+
+In the same private conversation, ask **“Why did the file operation fail?”**
+Where recent diagnostics are available,
+the brain can distinguish an unavailable tool or request check, an intent
+refusal, a node failure and a validated result returned to the model.
+
+These details last up to five minutes. They belong to your conversation and
+viewing scope; switching scope or using Forget can make them unavailable.
+The brain should say when evidence is missing. A returned result does not
+prove the answer appeared on your screen, that a whole document was read or
+that work finished. Do not resend a write solely because an answer is missing;
+check the file or task first.
+
 ## Choose a model
 
 Use **/model** to open the choices. Models reported as unavailable are disabled,

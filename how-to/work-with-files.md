@@ -40,6 +40,11 @@ sensitive content before sharing it. See
 [Brain Talk file research](talk-to-your-org-brain.md#research-files-across-nodes)
 for limits, coverage and privacy.
 
+If a Brain Talk file request fails, ask why in the same conversation soon
+afterward. Available diagnostics can explain the observed failure or returned
+result; missing evidence cannot establish whether a write happened. See
+[recent file diagnostics](talk-to-your-org-brain.md#ask-why-a-file-request-failed).
+
 ## Say Whether Editing Is Allowed
 
 For advice only:

@@ -59,3 +59,5 @@ matching browser, brain and node behaviour must be verified before publication.
 
 # 2026-12-01 — Image-independent request boundary
 Refine the retained-image restriction: replies using old images cannot start work; a separately checked current typed request can continue without old images or their derived private context where supported. Cross-link detailed Brain Talk rules. Browser org selection is independent of dashboard node; earlier node-isolation note is historical and is superseded by current guide privacy lines. No implementation routes, release pins or pending self-diagnostics claims.
+
+2026-12-01 private failure explanation: add rewrite-only public guidance for same-conversation recent file-operation diagnostics. No internal storage/routes/pins or raw content in prose. Explain five-minute expiry, missing evidence, operation result versus task/browser success, and Forget scope without promising cancellation of already-sent work. Verify final release before publication.
