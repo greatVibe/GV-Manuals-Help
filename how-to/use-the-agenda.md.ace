@@ -61,3 +61,5 @@ Rewrite-only from reviewed product behaviour. New prose contains no private
 source locations, service routes, live identifiers, credentials or deployment
 instructions. Candidate capability text is conditional on actual availability;
 matching browser, brain and node behaviour must be verified before publication.
+
+- 2026-12-02 (turn 533342a8): claim withdraws a waiting AI run; Dismiss run stops a run waiting for a node (engine d427640).

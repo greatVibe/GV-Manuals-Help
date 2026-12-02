@@ -78,7 +78,7 @@ Depending on your permissions:
 
 | Action | What it does |
 | --- | --- |
-| **Claim** | Assigns an unassigned task to you and starts it |
+| **Claim** | Assigns an unassigned task to you and starts it. An AI run still waiting to start is withdrawn, because you are doing the work |
 | **Start** | Marks it in progress (it does not run anything) |
 | **Complete** | Opens **What was done**: write a short summary, then **Complete**. See below |
 | **Defer** | Moves its due time |
@@ -88,7 +88,7 @@ Depending on your permissions:
 | **Run now with AI** | Requests a permitted run now, using the ranked Auto node and the task's suggested kind. Changed instructions or an agreement gate can require review. |
 | **Choose node** | Opens the node and kind chooser for manual preparation and confirmation. |
 | **Run at due** | Prepares a future run that you explicitly confirm. A due date alone does not start it. |
-| **Run again** / **Dismiss run** | Retries eligible failed work or clears its run notice, according to your permissions. |
+| **Run again** / **Dismiss run** | Retries eligible failed work or clears its run notice, according to your permissions. **Dismiss run** also stops a run that is waiting for a node: it makes no more attempts and clears within a few hours, when its start permission expires. |
 | **Run in console** | Puts the task into your prompt box so you can edit and send it yourself |
 | **Open full task** | Opens the complete task view |
 

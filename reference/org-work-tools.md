@@ -80,7 +80,7 @@ People do not need this page. Ask your agent in plain words; it picks the tool.
 | `org_task_get` | `id` | The task, your allowed actions, its history and comments |
 | `org_task_list` | `mine`, `status`, `scope`, `meshId`, `nodeId`, `label`, `sprint`, `project`, `dueBefore`, `limit` (up to 100), `cursor` | Filtered list; continue with `cursor` |
 | `org_task_update` | `id`, `version`, then **either** `op` (+ `reason`, + `outcome` on `submit` or `approve`) **or** fields (`title`, `body`, `priority`, `due`, `labels`, `assignee`, `sprint`, `project`) | Move the task through its life, or edit it. Never both in one call |
-| `org_task_claim` | `id`, `version` | Assign an unassigned or queued task to you and start it |
+| `org_task_claim` | `id`, `version` | Assign an unassigned or queued task to you and start it; a queued AI run, or one waiting for a node, is withdrawn |
 | `org_task_tick` | `id`, `itemId`, `evidenceRef` | Mark one checklist item done, citing evidence |
 | `org_task_comment` | `id`, `text` (up to 2,000) | Add a comment |
 | `org_task_report` | `id`, `kind` (`note`, `gvturn`, `file`, `link`, `support_issue`), `ref` (up to 500) | Attach evidence, such as your result card |
