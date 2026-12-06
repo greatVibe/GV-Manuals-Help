@@ -371,7 +371,7 @@ including edits, merges, publishing and deployments where permitted.
 Tests, required reviews and result receipts still apply. Privileged
 security changes, significant irreversible actions, explicit holds and
 person-only approval steps wait for you. A brief never expands your access
-or approves AI-prepared work for you. Say "stop" to end it early; this does
+or approves AI-prepared work for you. Name the brief to stop it early; this does
 not promise cancellation of work already dispatched.
 
 Tell it when to stop in any of these ways: "for 8 hours", "for 3 days",
@@ -383,6 +383,30 @@ If you name no end, the brief runs for 24 hours.
 You can set the end in one message and start it in the next. "Start it",
 "go ahead" or "I confirm" starts the brief you were just discussing. The card
 in Brain Talk shows when it has started.
+
+### Run separate stewards
+
+Where parallel stewards are available, ask for a **new steward** with a
+distinct label, for example: "Start another steward labelled Release checks
+to review the open release tasks for 8 hours." Check the proposed work and
+confirm the draft. Starting a new steward keeps your other stewards separate.
+
+Stewards coordinate inside your organisation's brain. Nodes run the task
+workers they dispatch. A task starting on a node does not move its steward
+to that node.
+
+Any signed-in member of the organisation can start a steward. It acts with
+that person's existing permissions, within the org policy. Starting one
+does not give you new access to tasks or nodes, or permission to run work you
+could not otherwise run. An unavailable capability or a reached limit
+appears as a refusal.
+
+Say "list running stewards" to see their labels, starters, end times and
+aggregate work counts. Other members' private task text and identifiers
+stay hidden. Name the label when changing or stopping one, for example
+"Stop the Release checks steward". If the target is unclear, the brain asks
+which steward you mean. Stopping one leaves the others running and does
+not promise cancellation of work already dispatched.
 
 ### Check a task or continue its work
 
