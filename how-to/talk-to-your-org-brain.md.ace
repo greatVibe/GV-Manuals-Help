@@ -169,3 +169,6 @@ Clarify that a known repository name can seed location discovery without requiri
 2026-12-01 private failure explanation: add rewrite-only public guidance for same-conversation recent file-operation diagnostics. No internal storage/routes/pins or raw content in prose. Explain five-minute expiry, missing evidence, operation result versus task/browser success, and Forget scope without promising cancellation of already-sent work. Verify final release before publication.
 
 2026-12-06 parallel steward guide, design before prose: explain org-brain coordination versus node task workers, any-member starts bounded by existing permissions, independent labels and exact stop/update, public aggregate list metadata with private content hidden, and unchanged worker cancellation limits. Conditional wording until matching reviewed rollout; no internal refs or host details. No new permission or execution guarantees.
+
+# 2026-12-06 approved parallel steward guide
+Document the approved limits of eight running stewards per organisation and three per person, conversational label correction before confirmation, and viewer eligibility under existing rights and org policy. Publish with matching verified rollout; no production two-person acceptance claim or internal release details.

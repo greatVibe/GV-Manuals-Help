@@ -395,7 +395,12 @@ Stewards coordinate inside your organisation's brain. Nodes run the task
 workers they dispatch. A task starting on a node does not move its steward
 to that node.
 
-Any signed-in member of the organisation can start a steward. It acts with
+You can run up to **8 stewards per organisation** and **3 per person**.
+Before confirming, ask for a label correction in the conversation, for
+example: "Call this steward Release review instead." Check the corrected
+draft before pressing **Confirm**.
+
+Any signed-in member of the organisation, including a viewer, can start a steward. It acts with
 that person's existing permissions, within the org policy. Starting one
 does not give you new access to tasks or nodes, or permission to run work you
 could not otherwise run. An unavailable capability or a reached limit
