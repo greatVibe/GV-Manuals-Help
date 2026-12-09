@@ -1,4 +1,5 @@
 file: talk-to-your-org-brain.md
+lastModified-b651: 2026-12-09 — Read spreadsheets: workbook limit 32 MiB with a 64 MiB unpacked cap; a too-large workbook is named in the answer (turn b651e612). Merge when gvmesh 0.6.463 and the brain release are live.
 lastModified-files-v2: 2026-12-09 (turn a0230800): Files and Research files describe the current file tools, standard for every organisation since 4 Dec 2026: create/append/replace-with-version, up to 16 exact edits, folders, eight-node search, three-level listing, size/version checks, 512 KiB reads pinned to one version, 512 KiB deep-answer budget, named refusal reasons. Source: gv-org-brain filecheck.go tool text and ToolsContract (main 4e602c48).
 lastModified-cap: 2026-12-06 (turn 09240122): brief end at most 5 days, "for 3 days" example, no end named = 24 hours (was 24 h max, next 9am default).
 created: 2026-11-15

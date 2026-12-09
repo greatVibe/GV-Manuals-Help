@@ -261,8 +261,10 @@ cell, for example `Inputs!B7`. It can include each cell's formula.
 - Macro-enabled workbooks (`.xlsm`), older `.xls` files, password-protected
   workbooks and other document types are not read. Ask the brain to hand the
   job to a node instead.
-- Workbooks of at most 8 MiB are read. A very large sheet may be read in
-  part, and the answer says so.
+- Workbooks of at most 32 MiB are read, as long as their contents unpack
+  to no more than 64 MiB. A workbook over either limit is named in the
+  answer as too large. A very large sheet may be read in part, and the
+  answer says so.
 - If the node needs an update first, the brain says so.
 - The privacy rules for text files apply: a workbook with a known secret
   marker in the cells being read is refused.
