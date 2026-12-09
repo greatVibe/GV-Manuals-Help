@@ -169,11 +169,13 @@ it is not permission to substitute a broader action.
 - **Files:** where enabled, ask the brain to find and read documentation
   for your current question. You can name a node or file, but you do not need
   to know the exact location. See [Research files across nodes](#research-files-across-nodes)
-  for search, reading limits and privacy. New files must not already exist;
-  an edit replaces one exact unique match. There is no file-delete,
-  binary-file or replace-all operation. Check an uncertain write before
-  another attempt. These tools do not promise protection against another
-  writer changing the file at the same time.
+  for search, reading limits and privacy. The brain can create a new text
+  file, add to the end of one, or replace one. A replacement only goes
+  through when the file is still the version the brain read, so it does not
+  overwrite someone else's newer change. An edit changes up to 16 exact
+  passages in one step; each passage must match exactly once. The brain can
+  also create folders. There is no file-delete, binary-file or replace-all
+  operation. Check an uncertain write before another attempt.
 - **Headlines and weather:** where enabled, ask for world or technology
   headlines, or type coordinates in the current question, for example
   "weather at -36.8,174.7". Weather does not infer your location from your
@@ -191,8 +193,10 @@ inside files and read the matching passages. For example:
 The brain should look for relevant documentation and follow useful references
 when they help answer your question. If you have not named a node, it first
 checks the nodes your current access permits, then searches suitable nodes
-separately. It can search several nodes together. A folder on one node does
-not imply the same folder exists on another. Naming a node or folder narrows
+separately. It can search up to eight nodes in one step, by file name, by
+text inside files, or both. A folder on one node does not imply the same
+folder exists on another. It can also list a folder up to three levels deep
+and check a file's size and version without reading it. Naming a node or folder narrows
 the work. You can also name a repository: the brain can discover its
 directory before searching, without asking you to supply the exact path.
 Discovery still depends on your current access.
@@ -209,15 +213,15 @@ The brain should report the failed check without inventing a permission fix.
 A listed tool or repository does not prove it ran: file claims need returned
 file or search results.
 
-Text reads use UTF-8 pages: 64 KiB by default, up to 128 KiB per requested
-page, from an eligible source of at most 8 MiB. A page can be shorter to fit
-the response limit. The brain can continue with the returned file version
+Text reads cover UTF-8 files of at most 8 MiB. The brain reads up to
+512 KiB in one step; the node sends it in pages that all belong to the same
+version of the file. The brain can continue with the returned file version
 and offset. If the file changes, it must restart rather than join passages
 from different versions. Reaching the end of a continuation page does not
 mean earlier pages were read.
 
-One answer has a 256 KiB file-evidence budget, including the surrounding
-source details. A large source may fit the reader but exceed that answer's
+One answer has a 256 KiB file-evidence budget, or 512 KiB for a deep
+answer, including the surrounding source details. A large source may fit the reader but exceed that answer's
 budget. The brain should narrow the search, read selected sections and name
 what it did not read. Ask for a focused follow-up when more evidence is
 needed; do not assume the whole document or folder was reviewed.
@@ -230,8 +234,11 @@ automatic public-web query. Your question can still contain private text:
 check it before choosing public research. The answer and remembered private
 conversation may contain text derived from the files.
 
-Credential stores and files with known secret markers are refused. This is
-not a guarantee that every secret can be detected. Keep sensitive material
+Credential stores and files with known secret markers are refused. A
+refusal names its reason: a protected location, a known secret marker, a
+link the brain will not follow, or a node permission. Do not ask the brain
+to work around a refusal. This is not a guarantee that every secret can be
+detected. Keep sensitive material
 out of unnecessary searches, and check an answer before sharing it.
 
 ### Ask why a file request failed
