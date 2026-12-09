@@ -174,8 +174,10 @@ it is not permission to substitute a broader action.
   through when the file is still the version the brain read, so it does not
   overwrite someone else's newer change. An edit changes up to 16 exact
   passages in one step; each passage must match exactly once. The brain can
-  also create folders. There is no file-delete, binary-file or replace-all
-  operation. Check an uncertain write before another attempt.
+  also create folders. It can read Excel workbooks too; see
+  [Read spreadsheets](#read-spreadsheets). There is no file-delete,
+  binary-file or replace-all operation. Check an uncertain write before
+  another attempt.
 - **Headlines and weather:** where enabled, ask for world or technology
   headlines, or type coordinates in the current question, for example
   "weather at -36.8,174.7". Weather does not infer your location from your
@@ -240,6 +242,30 @@ link the brain will not follow, or a node permission. Do not ask the brain
 to work around a refusal. This is not a guarantee that every secret can be
 detected. Keep sensitive material
 out of unnecessary searches, and check an answer before sharing it.
+
+### Read spreadsheets
+
+Where your organisation's brain and the node holding the file support it,
+the brain can read Excel workbooks (`.xlsx`). For example:
+
+> Read version 25 of the pricing workbook and tell me what each sheet does.
+
+The brain first reads an outline: the sheets and their size, hidden sheets
+(marked as hidden), named ranges and the first cells of the first sheets.
+Then it reads the sheets or ranges it needs and cites the file, sheet and
+cell, for example `Inputs!B7`. It can include each cell's formula.
+
+- Values are what Excel showed when the file was last saved. The brain does
+  not recalculate formulas, so a cell can show a formula with no value when
+  the file was saved by a tool that does not store results.
+- Macro-enabled workbooks (`.xlsm`), older `.xls` files, password-protected
+  workbooks and other document types are not read. Ask the brain to hand the
+  job to a node instead.
+- Workbooks of at most 8 MiB are read. A very large sheet may be read in
+  part, and the answer says so.
+- If the node needs an update first, the brain says so.
+- The privacy rules for text files apply: a workbook with a known secret
+  marker in the cells being read is refused.
 
 ### Ask why a file request failed
 

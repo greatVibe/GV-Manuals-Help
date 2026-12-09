@@ -176,3 +176,4 @@ Document the approved limits of eight running stewards per organisation and thre
 
 # 2026-12-06 parallel steward publication gate
 Brain serving protocol verified first. Matching Gateway and Konui releases verified on ring0 and all six regional rings before publication. The new public guide section retains 8/org and 3/person caps, conversational label correction, member/viewer inherited permissions and private-content filtering. Actual two-person acceptance remains separate and unclaimed.
+- 2026-12-09 (turn a0230800, branch docs/brain-doc-read-workbooks): Read spreadsheets section (doc_read xlsx: outline first, sheet/range, formulas, stored values not recalculated, .xlsm/.xls/password/other types not read, 8 MiB, node update notice, secret-marker refusal). PUBLICATION GATE: merge only when doc_read is released (gvmesh, gateway and brain, design slice X4) and the Brain Talk replay passes; until then this describes unreleased behaviour.
