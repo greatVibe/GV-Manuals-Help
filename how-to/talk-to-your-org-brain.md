@@ -174,8 +174,10 @@ it is not permission to substitute a broader action.
   through when the file is still the version the brain read, so it does not
   overwrite someone else's newer change. An edit changes up to 16 exact
   passages in one step; each passage must match exactly once. The brain can
-  also create folders. It can read Excel workbooks too; see
-  [Read spreadsheets](#read-spreadsheets). There is no file-delete,
+  also create folders. It can read Excel workbooks, Word documents and
+  PowerPoint decks too; see [Read spreadsheets](#read-spreadsheets) and
+  [Read Word documents and PowerPoint decks](#read-word-documents-and-powerpoint-decks).
+  There is no file-delete,
   binary-file or replace-all operation. Check an uncertain write before
   another attempt.
 - **Headlines and weather:** where enabled, ask for world or technology
@@ -259,15 +261,43 @@ cell, for example `Inputs!B7`. It can include each cell's formula.
   not recalculate formulas, so a cell can show a formula with no value when
   the file was saved by a tool that does not store results.
 - Macro-enabled workbooks (`.xlsm`), older `.xls` files, password-protected
-  workbooks and other document types are not read. Ask the brain to hand the
+  workbooks and CSV files are not read this way. Ask the brain to hand the
   job to a node instead.
 - Workbooks of at most 32 MiB are read, as long as their contents unpack
-  to no more than 64 MiB. A workbook over either limit is named in the
+  to no more than 256 MiB. A workbook over either limit is named in the
   answer as too large. A very large sheet may be read in part, and the
   answer says so.
 - If the node needs an update first, the brain says so.
 - The privacy rules for text files apply: a workbook with a known secret
   marker in the cells being read is refused.
+
+### Read Word documents and PowerPoint decks
+
+Where your organisation's brain and the node holding the file support it,
+the brain can also read Word documents (`.docx`) and PowerPoint decks
+(`.pptx`). For example:
+
+> Read the channel plan in the uploads folder and summarise the risks.
+
+> What does slide 4 of the board update say, and what are the speaker notes?
+
+- **Word documents:** the brain first sees the outline of headings, then
+  every paragraph in order. It cites paragraphs by number, for example `P12`,
+  and table cells by table, row and column. Lists keep their level.
+  Headers, footers, footnotes, comments and tracked deletions are not read.
+- **PowerPoint decks:** the brain reads slides in presentation order,
+  including hidden slides (marked as hidden). Each slide gives its title,
+  its text, table cells and the speaker notes. Charts, SmartArt, pictures
+  and embedded objects are not read. The brain cites by slide.
+- Macro-enabled files (`.docm`, `.pptm`), older `.doc` and `.ppt` files and
+  password-protected files are not read this way. Ask the brain to hand the
+  job to a node instead.
+- The same size limits as workbooks apply: at most 32 MiB, unpacking to no
+  more than 256 MiB. A long document may be read in pages, and the answer
+  says when only part was read.
+- If the node needs an update first, the brain says so.
+- The privacy rules for text files apply: a file with a known secret marker
+  in the text is refused.
 
 ### Ask why a file request failed
 
