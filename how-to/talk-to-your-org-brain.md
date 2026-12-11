@@ -258,9 +258,10 @@ The brain first reads an outline: the sheets and their size, hidden sheets
 Then it reads the sheets or ranges it needs and cites the file, sheet and
 cell, for example `Inputs!B7`. It can include each cell's formula.
 
-- Values are what Excel showed when the file was last saved. The brain does
-  not recalculate formulas, so a cell can show a formula with no value when
-  the file was saved by a tool that does not store results.
+- Values are what Excel showed when the file was last saved. A normal read
+  does not recalculate formulas, so a cell can show a formula with no value
+  when the file was saved by a tool that does not store results. To get
+  current values, ask for a recalculation (see below).
 - Macro-enabled workbooks (`.xlsm`), older `.xls` files, password-protected
   workbooks and CSV files are not read this way. Ask the brain to hand the
   job to a node instead.
@@ -271,6 +272,34 @@ cell, for example `Inputs!B7`. It can include each cell's formula.
 - If the node needs an update first, the brain says so.
 - The privacy rules for text files apply: a workbook with a known secret
   marker in the cells being read is refused.
+
+#### Recalculate a workbook
+
+If saved values may be stale, ask in Brain Talk:
+
+> Recalculate the pricing workbook, then tell me the first month cash goes negative.
+
+The brain does not do this inline. It starts a job on the node that holds the
+file. The node runs LibreOffice without a network connection on a private copy,
+writes the recalculated copy into a `.gv-recalc` folder beside the original
+(your file is not changed), and the brain reads that copy.
+
+- It needs a node with LibreOffice and the `doc.recalc.v1` capability, a brain
+  with jobs turned on, and permission to create files in the workbook's folder.
+  The brain says when one of these is missing, and asks you to confirm first if
+  it needs permission.
+- The answer names the engine, the time and the first 12 characters of the
+  source file's version, and says the values were recalculated.
+- Before it relies on the numbers, the node recomputes every formula and
+  compares it with the saved values. The answer reports the result:
+  `verified` (all match), `differs` (it lists up to 20 cells where they do not,
+  so the saved values may be stale or the engines disagree) or `unchecked`
+  (no saved values to compare).
+- LibreOffice is an independent engine, not Excel. A match with Excel's saved
+  values is strong evidence; some functions, dynamic arrays and iterative
+  calculation can still differ.
+- Only `.xlsx` files. Large models can take a minute or two; the limit is
+  120 seconds.
 
 ### Read Word documents and PowerPoint decks
 
