@@ -174,9 +174,10 @@ it is not permission to substitute a broader action.
   through when the file is still the version the brain read, so it does not
   overwrite someone else's newer change. An edit changes up to 16 exact
   passages in one step; each passage must match exactly once. The brain can
-  also create folders. It can read Excel workbooks, Word documents and
-  PowerPoint decks too; see [Read spreadsheets](#read-spreadsheets) and
-  [Read Word documents and PowerPoint decks](#read-word-documents-and-powerpoint-decks).
+  also create folders. It can read Excel workbooks, Word documents,
+  PowerPoint decks and PDFs too, and shows them inline; see [Read spreadsheets](#read-spreadsheets),
+  [Read Word documents and PowerPoint decks](#read-word-documents-and-powerpoint-decks)
+  and [See files inline](#see-files-inline).
   There is no file-delete,
   binary-file or replace-all operation. Check an uncertain write before
   another attempt.
@@ -298,6 +299,52 @@ the brain can also read Word documents (`.docx`) and PowerPoint decks
 - If the node needs an update first, the brain says so.
 - The privacy rules for text files apply: a file with a known secret marker
   in the text is refused.
+
+### See files inline
+
+When the brain reads a document to answer you, Brain Talk shows that file
+right under the answer. You do not need to open anything.
+
+- **PDF, Word and PowerPoint:** the real pages, as images. The card opens on
+  the page, slide or paragraph the answer cites, and marks the cited
+  paragraph in Word.
+- **Excel:** a sheet grid with column letters and row numbers, 40 rows at a
+  time. It opens on the sheet and cell the answer cites, for example
+  `Revenue!B52`, and marks that cell. Where the node has the latest update,
+  the grid keeps the workbook's look: column widths, merged cells, bold and
+  coloured text, fills, borders, alignment and hidden rows and columns.
+  Values are shown as Excel last saved them; formulas are not shown.
+
+The brain can also read PDFs. It cites PDF pages as `p.4`. A scanned PDF
+without a text layer reads as empty pages.
+
+To see a file, ask for it:
+
+> Show me the pricing workbook.
+
+> Preview the board deck.
+
+Move around the card with the arrows under it, a swipe, or the arrow keys.
+In a workbook the arrows move between sheets, and **More rows** and
+**Earlier rows** page through a sheet. Tap the page or the expand button
+for full screen; double-tap to zoom. You can also say or type:
+
+- "next page", "previous page", "first page", "last page"
+- "page 4" or "slide 3"
+- "full screen", "exit full screen", "close the preview"
+
+These work on the card on screen without asking the brain. In a workbook,
+"next page" moves to the next sheet.
+
+- Each file has one card in the conversation. A later answer about the same
+  file moves its card down to that answer.
+- Images, CSV files and older or macro-enabled formats have no inline
+  preview.
+- The node that holds the file renders the pages. If it lacks the document
+  tools, the card cannot show pages; the brain can still read the text. Only page images and sheet cells reach your browser, never the
+  file itself.
+- A file with a known secret marker in its text is refused. Pictures inside
+  a page are not checked for secrets, so they show as they are.
 
 ### Ask why a file request failed
 
