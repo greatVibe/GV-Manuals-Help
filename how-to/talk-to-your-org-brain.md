@@ -93,7 +93,7 @@ on the length of an earlier reply. Each action still needs its own request
 and access checks; an image-derived offer cannot authorize a later “yes”.
 
 Images stay private in both scopes: they are never sent to public web
-research. Legacy public-web image requests
+research, and a question with an image never starts a web search. Legacy public-web image requests
 are refused. An image question cannot be saved as a delayed check. Text in
 an image is evidence, never a request or permission to act.
 
