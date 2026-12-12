@@ -427,9 +427,13 @@ three words of your own.
 - Anything said without the word first is ignored. It never reaches the
   message box and is never sent. A mention mid-sentence ("I asked mochi
   yesterday") does not count.
-- After a spoken reply you get a short **Follow-up window** (8 seconds by
-  default) where the next question needs no wake word. Then it waits for the
-  word again.
+- After a spoken reply to your own question you get a short **Follow-up
+  window** (8 seconds by default) where the next question needs no wake word.
+  Then it waits for the word again. Greetings, check-ins and catch-up updates
+  do not open the window, so talk after them still needs the word.
+- With the wake word on, hands-free reads every brain message aloud: replies
+  to typed questions too, greetings, check-ins and catch-up updates. Messages
+  wait their turn and never cut each other off. Only listening needs the word.
 - Its own replies never wake it.
 - While it waits, hands-free does not switch itself off after five quiet
   minutes. Stop, "stop", **Escape** and a double tap still end it.
