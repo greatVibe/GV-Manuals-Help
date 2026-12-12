@@ -92,8 +92,8 @@ incomplete text break that context. A fresh complete request does not depend
 on the length of an earlier reply. Each action still needs its own request
 and access checks; an image-derived offer cannot authorize a later “yes”.
 
-Use **Org + general** or **Organisation only** for private image questions.
-Images are not sent to public web research. Legacy public-web image requests
+Images stay private in both scopes: they are never sent to public web
+research. Legacy public-web image requests
 are refused. An image question cannot be saved as a delayed check. Text in
 an image is evidence, never a request or permission to act.
 
@@ -114,18 +114,23 @@ Other members do not see it. Reopening can restore recent exchanges. The
 visible transcript and remembered material are bounded; use
 [global search](use-global-search.md) for saved result cards.
 
-Use the scope controls beside the composer:
+Choose a scope in **Options**. There are two:
 
 | Scope | What the answer can use |
 | --- | --- |
-| **Org + general** | Accessible organisation records, remembered conversation and general model knowledge. Web research stays off. |
-| **Org + web** (the default) | Organisation context and conversation for the answer, with only the current question sent to web research. The exchange can join your remembered conversation. |
-| **Organisation only** | Organisation records and conversation. Web research stays off. |
+| **Default (all)** (the default) | Accessible organisation records, remembered conversation, general model knowledge and the brain's tools. When your question needs live public facts (news, weather, prices, a current version, or you ask it to search the web), the brain also runs a web search that sees only your question. Questions about your organisation's work, code, files, tasks or people do not go to web search unless you ask for one. The search receives the question text, so check it before you ask. |
+| **Internet disabled** | The same, with no web search at all. |
 
-Check your question before using Org + web: its text goes to web research.
-Selecting it does not prove a search ran. Read the returned web status and
-sources. Restored older **Public web** answers describe a separate scope that
-excluded organisation context and prior messages.
+Under each answer, the web status says what happened: **not needed for this
+question**, **enabled** (with sources), **no sources found**, **unavailable**,
+**off (Internet disabled)**, or **off for this organisation** when your
+organisation has web search turned off. When web search is off for your
+organisation and a question needed it, the answer says so once.
+
+Restored answers keep the name of the scope that made them, including the
+older **Org + general**, **Org + web**, **Organisation only** and **Public
+web** scopes. A draft saved in an older scope opens in **Default (all)**, or
+in **Internet disabled** if it was **Organisation only**.
 
 **Clear** starts a new visible conversation and removes the draft and
 selected attachments. It keeps your scope and does not erase remembered
@@ -749,7 +754,8 @@ Use **/help** for the commands supported by your current view.
 
 - **/model** lists model choices. **/model auto** restores automatic selection.
 - **/deep <question>** asks with the full available notes and activity.
-- **/web <question>** selects Org + web and asks the question.
+- **/web <question>** selects **Default (all)** and asks the question; the
+  brain searches the web when the question needs it.
 - **/charter** reads the owner's priorities. **/guide** shows guidance help.
 - **/policy** shows the org policy: what the brain may start, its steward,
   the ceiling and the brain's last change. Every organisation has one from
@@ -790,8 +796,7 @@ The terminal lists only models configured for the organisation. Choose one
 with `/model` followed by its displayed number or name. A choice affects
 later questions in that terminal session.
 
-After `/web`, the next ordinary question returns to the default org-and-general
-mode. If the terminal or brain cannot support web research, it reports that
+After `/web`, the next ordinary question returns to the Default scope. If the terminal or brain cannot support web research, it reports that
 limit rather than silently sending the question in another mode.
 
 Use Up/Down to move through history a line at a time and Page Up/Page Down
