@@ -9,7 +9,7 @@ lastModified-files-v2: 2026-12-09 (turn a0230800): Files and Research files desc
 lastModified-cap: 2026-12-06 (turn 09240122): brief end at most 5 days, "for 3 days" example, no end named = 24 hours (was 24 h max, next 9am default).
 created: 2026-11-15
 lastModified: 2026-11-26 — Ask for work: requested changes go through, follow a run, change cards.
-lastModified: 2026-12-12 (turn edb8182b) — Web apps on your nodes (servers card, inline View, brain reads live page text), picture gallery, quiet lines for offline/empty nodes, web research on for every organisation.
+lastModified: 2026-12-12 (turn edb8182b) — Web apps on your nodes (servers card, inline View, brain reads live page text), picture gallery, quiet lines for offline/empty nodes, web research on for every organisation; Interrupt while it speaks (prototype) section; apps need operate access.
 consumers: [GreatVibe users, Mochi agents, documentation maintainers]
 produces: [public Brain Talk guide: native input, private memory, sources, work authority, requested-change confirmation, run follow line, delayed-check receipts and terminal alternative]
 ---

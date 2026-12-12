@@ -414,7 +414,9 @@ card, with a section per node.
 - **Open** opens the app in a new tab, as before.
 - The brain can read the live page's text to discuss what the app shows or
   how to improve it. It reads text only: it does not see the layout,
-  pictures or colours, and says so. You need operate access to that node.
+  pictures or colours, and says so.
+- **View**, **Open** and the brain's page read need operate access to that
+  node. Without it the view says so instead of opening the app.
 
 The live view uses a short-lived sign-in that works only inside the
 dashboard. Some browsers, such as older Safari, may block it; use **Open in
@@ -474,6 +476,25 @@ computer once its speech pack is installed, so waiting for the word sends no
 audio anywhere. Options shows whether waiting is on this computer. Other
 browsers, and Chrome on phones, use the browser's speech service while they
 wait, as they do for ordinary hands-free.
+
+### Interrupt while it speaks
+
+This is a prototype and off until you tick **Interrupt while it speaks** under
+**Voice**. With it on, you can talk over a spoken reply instead of waiting for
+it to finish, with **Speak** and **Listen again** or in hands-free. While it can
+hear you, the status reads "Speaking · talk to interrupt". With the wake word on in
+hands-free, it reads "say mochi to interrupt" and the word comes first.
+
+- "stop" stops everything. "hold on" pauses and "carry on" or "continue"
+  picks up from the sentence it was on.
+- On phones and in Safari the browser cannot keep its own voice out of the
+  microphone. There, talking over a reply only stops it: it says "Go ahead."
+  and you ask your question then. A short phrase or a noise does nothing.
+- Desktop Chrome can listen through an echo-cancelled microphone and takes
+  your question straight away when it can. A headset helps everywhere.
+- If the status reads "can't listen while speaking on this browser", your
+  browser refused to listen during speech. The reply still finishes and
+  listening starts after it as usual.
 
 ## Choose a model
 
