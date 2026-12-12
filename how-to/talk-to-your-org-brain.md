@@ -363,12 +363,16 @@ Brain Talk also shows these under an answer:
   usual secret check.
 - **Pictures on a node:** ask "show me the site photo" and the brain shows
   a PNG, JPEG, WebP or GIF image from a node. Tap it for full screen and
-  zoom. The picture is re-encoded, so camera details such as location are
+  zoom. Two or more pictures in one answer show as a gallery: tap a tile to
+  open the viewer, then use the arrows, a swipe or the arrow keys to move
+  between them. Select tiles with their corner check, or press and hold a
+  tile, then choose **Ask about these** to put a question naming them in
+  your message box, or **Show larger**. The picture is re-encoded, so camera details such as location are
   dropped. The brain sees the picture too, so it can describe it: the
   picture is sent to the organisation's AI provider. Up to four pictures
   per question carry pixels.
-- **Web stories and pictures:** when your organisation has web research
-  on, the brain can open a public news article, an RSS or Atom feed, or a
+- **Web stories and pictures:** web research is on for every organisation,
+  so the brain can open a public news article, an RSS or Atom feed, or a
   public picture. You get a reader view with the title, the site, the text
   and the lead image, and **Open original** links to the publisher. Tap
   **Show the whole story** for the full text. The brain opens only links
@@ -382,12 +386,39 @@ Brain Talk also shows these under an answer:
   lists a node's credentials, connectors or servers by name, type and
   state. It never shows secret values, tokens or full URLs. You need read
   access to that node. The card's button opens that node's Settings card.
+  For servers, see [Web apps on your nodes](#web-apps-on-your-nodes).
+- **Nodes it could not check:** a node that is offline, or that has nothing
+  to list, is not an error. Brain Talk shows one quiet line with the node
+  names, such as "Not checked: MacMini is offline." or "No servers on Tui
+  and Falcon." Only a change you asked for that failed, such as a save,
+  shows as a problem.
 
 You can also say or type:
 
 - "read the story" to hear the newest story card read aloud
 - "open credentials", "open connectors" or "open servers" to open that
   Settings card for the node on screen
+
+### Web apps on your nodes
+
+Ask "what servers are running on Lion?" and the servers card lists that
+node's apps, running web apps first, each with its port. Built-in terminal
+tools such as htop or tmux are hidden behind a "built-in utilities hidden"
+line; ask for them if you want them. Servers from several nodes share one
+card, with a section per node.
+
+- **View** opens a running web app inside the card, so you can use it
+  without leaving the conversation. Use the expand button for full screen
+  and **Open in new tab** to open it in your browser. The app runs in a
+  locked-down frame and cannot reach the rest of the dashboard.
+- **Open** opens the app in a new tab, as before.
+- The brain can read the live page's text to discuss what the app shows or
+  how to improve it. It reads text only: it does not see the layout,
+  pictures or colours, and says so. You need operate access to that node.
+
+The live view uses a short-lived sign-in that works only inside the
+dashboard. Some browsers, such as older Safari, may block it; use **Open in
+new tab** there. An app that refuses to be framed shows a blank view.
 
 ### Ask why a file request failed
 
