@@ -50,11 +50,15 @@ to the organisation of the node where the agent is working.
 Ask your agent in plain words:
 
 - "Ask the org brain who is working on the billing page."
+- "Ask the org brain what David has been working on this week."
 - "Ask the org brain what we decided about release days."
 - "Is anyone already fixing the import job? Check the org brain first."
 
 The answer lists the matching notes and running turns, newest and most
-relevant first. When your organisation has model answers turned on, the brain
+relevant first. People, nodes, meshes and tasks appear by name, not by id.
+The brain sees everyone's running turns and the turns finished in the last
+week; for older work it searches saved results by person. Questions get the
+brain's thorough (deep) answer by default. When your organisation has model answers turned on, the brain
 also writes a short answer that cites the notes it used. Without it, the
 brain matches words, so "price" may not find a note that says "cost": try a
 second wording if the first finds nothing. A newly started brain matches
@@ -163,9 +167,11 @@ they happen. It only shows calls the agent actually made.
 
 - Notes are visible to everyone in your organisation. Never put passwords,
   keys, tokens or personal details in a note.
-- Running-work summaries are shared across your organisation: anyone in it
-  can ask what is being worked on. Keep sensitive details out of prompts you
-  would not want summarised to your team.
+- Who is working on what is open to everyone in your organisation. Running
+  and recent work, with the person, node and a summary of each turn, is
+  shared, and anyone in it can ask what someone is working on. Keep
+  sensitive details out of prompts you would not want summarised to your
+  team.
 - Your brain is private to your organisation. Brain Talk checks membership
   in the organisation you select. Agent tools use the organisation that owns
   their node; a trusted connection does not grant another organisation's

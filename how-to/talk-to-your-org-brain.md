@@ -166,6 +166,11 @@ it is not permission to substitute a broader action.
   read the exact saved result or turn, including its actions and sources.
   Long records arrive in pages. One search page is not a complete history
   audit. Hidden reasoning and image payloads are omitted.
+- **People:** ask "What is David working on?" or "What were Ada's last
+  turns?" The brain names people, nodes, meshes and tasks rather than showing
+  ids. It matches the person to their running turns and the turns they
+  finished in the last week. For older work it searches saved results by
+  that person.
 - **Files:** where enabled, ask the brain to find and read documentation
   for your current question. You can name a node or file, but you do not need
   to know the exact location. See [Research files across nodes](#research-files-across-nodes)
@@ -397,6 +402,43 @@ The brain should say when evidence is missing. A returned result does not
 prove the answer appeared on your screen, that a whole document was read or
 that work finished. Do not resend a write solely because an answer is missing;
 check the file or task first.
+
+## Talk and listen
+
+Open **Options** and tick **Talk and listen** under **Voice**. Set it up while
+parked: it is not for use while driving.
+
+- **Speak** in the message box listens for one question.
+- **Hands-free**: double tap (or double click) an empty part of the
+  conversation. Brain Talk listens, sends when you pause, reads the reply and
+  listens again. Say "stop", press **Escape** or double tap again to end it.
+- Your browser turns speech into text. In most browsers its speech service
+  hears the audio, not greatVibe. greatVibe receives only the text you send.
+
+### Wake word
+
+Leaving hands-free on all day? Turn on **Wake word** under **Voice**. It is off
+until you turn it on. The default word is "mochi", and you can choose one to
+three words of your own.
+
+- Start with the word and ask in the same breath: "Mochi, what's on today?"
+  sends "what's on today?" with no extra wait. A short tone confirms it heard
+  the word.
+- Anything said without the word first is ignored. It never reaches the
+  message box and is never sent. A mention mid-sentence ("I asked mochi
+  yesterday") does not count.
+- After a spoken reply you get a short **Follow-up window** (8 seconds by
+  default) where the next question needs no wake word. Then it waits for the
+  word again.
+- Its own replies never wake it.
+- While it waits, hands-free does not switch itself off after five quiet
+  minutes. Stop, "stop", **Escape** and a double tap still end it.
+
+Where the listening happens: desktop Chrome can recognise speech on your
+computer once its speech pack is installed, so waiting for the word sends no
+audio anywhere. Options shows whether waiting is on this computer. Other
+browsers, and Chrome on phones, use the browser's speech service while they
+wait, as they do for ordinary hands-free.
 
 ## Choose a model
 
@@ -703,7 +745,9 @@ before saving it again.
 ## Privacy and shared notes
 
 An explicitly saved note is visible to your organisation. Private conversation
-memory is separate. Do not include passwords, keys or tokens in a question or
+memory is separate. Who is working on what is open to everyone in your
+organisation: the brain can name the person, node and turn for any member's
+running or recent work. Do not include passwords, keys or tokens in a question or
 note. Questions go to the brain and, for model answers, its configured provider.
 Pictures the brain looks at go to that provider too.
 Turning web research off does not keep the question inside your browser.
