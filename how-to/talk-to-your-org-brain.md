@@ -338,13 +338,51 @@ These work on the card on screen without asking the brain. In a workbook,
 
 - Each file has one card in the conversation. A later answer about the same
   file moves its card down to that answer.
-- Images, CSV files and older or macro-enabled formats have no inline
-  preview.
+- CSV files and older or macro-enabled formats have no inline preview.
+  Pictures show as image cards; see
+  [Code, pictures, stories and diagrams](#code-pictures-stories-and-diagrams).
 - The node that holds the file renders the pages. If it lacks the document
   tools, the card cannot show pages; the brain can still read the text. Only page images and sheet cells reach your browser, never the
   file itself.
 - A file with a known secret marker in its text is refused. Pictures inside
   a page are not checked for secrets, so they show as they are.
+
+### Code, pictures, stories and diagrams
+
+Brain Talk also shows these under an answer:
+
+- **Code and text files:** when the brain reads a text file on a node, a
+  code card shows the lines it cites, or the whole file, with syntax
+  colours. Use **Copy** to copy the lines shown, **Wrap** for long lines,
+  and the expand button for full screen. The text comes through the node's
+  usual secret check.
+- **Pictures on a node:** ask "show me the site photo" and the brain shows
+  a PNG, JPEG, WebP or GIF image from a node. Tap it for full screen and
+  zoom. The picture is re-encoded, so camera details such as location are
+  dropped. The brain sees the picture too, so it can describe it: the
+  picture is sent to the organisation's AI provider. Up to four pictures
+  per question carry pixels.
+- **Web stories and pictures:** when your organisation has web research
+  on, the brain can open a public news article, an RSS or Atom feed, or a
+  public picture. You get a reader view with the title, the site, the text
+  and the lead image, and **Open original** links to the publisher. Tap
+  **Show the whole story** for the full text. The brain opens only links
+  you typed in your question, or links that a story, feed or news headline
+  it already read in this answer gave it. To open a link from elsewhere,
+  paste it into your question.
+- **Diagrams and tables:** the brain can draw one diagram or table under
+  an answer. Every fact in it must come from the answer's sources. Use the
+  expand button for full screen.
+- **Node settings:** ask "what credentials does tui have?" and the brain
+  lists a node's credentials, connectors or servers by name, type and
+  state. It never shows secret values, tokens or full URLs. You need read
+  access to that node. The card's button opens that node's Settings card.
+
+You can also say or type:
+
+- "read the story" to hear the newest story card read aloud
+- "open credentials", "open connectors" or "open servers" to open that
+  Settings card for the node on screen
 
 ### Ask why a file request failed
 
@@ -667,6 +705,7 @@ before saving it again.
 An explicitly saved note is visible to your organisation. Private conversation
 memory is separate. Do not include passwords, keys or tokens in a question or
 note. Questions go to the brain and, for model answers, its configured provider.
+Pictures the brain looks at go to that provider too.
 Turning web research off does not keep the question inside your browser.
 
 ## Related
