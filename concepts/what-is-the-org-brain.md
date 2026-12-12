@@ -52,6 +52,7 @@ Ask your agent in plain words:
 - "Ask the org brain who is working on the billing page."
 - "Ask the org brain what we decided about release days."
 - "Is anyone already fixing the import job? Check the org brain first."
+- "Ask the org brain what David has been working on."
 
 The answer lists the matching notes and running turns, newest and most
 relevant first. When your organisation has model answers turned on, the brain
@@ -164,7 +165,9 @@ they happen. It only shows calls the agent actually made.
 - Notes are visible to everyone in your organisation. Never put passwords,
   keys, tokens or personal details in a note.
 - Running-work summaries are shared across your organisation: anyone in it
-  can ask what is being worked on. Keep sensitive details out of prompts you
+  can ask what is being worked on, and by whom. Turns, tasks and saved cards
+  carry the name and username of the member who ran them, taken from the
+  organisation's member list. Keep sensitive details out of prompts you
   would not want summarised to your team.
 - Your brain is private to your organisation. Brain Talk checks membership
   in the organisation you select. Agent tools use the organisation that owns

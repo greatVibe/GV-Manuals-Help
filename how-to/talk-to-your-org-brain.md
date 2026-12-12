@@ -165,7 +165,12 @@ it is not permission to substitute a broader action.
 - **Past work:** where full history reading is enabled, ask the brain to
   read the exact saved result or turn, including its actions and sources.
   Long records arrive in pages. One search page is not a complete history
-  audit. Hidden reasoning and image payloads are omitted.
+  audit. Hidden reasoning and image payloads are omitted. Ask by name:
+  "what has David been working on?" The brain names people on running
+  turns, tasks and saved cards, shows running and recently ended turns first,
+  then searches saved cards by that person for older work. It names only
+  members of your organisation, and shows a bare ID when it cannot name
+  someone. A card's submitter is what the node recorded, so treat it as a lead.
 - **Files:** where enabled, ask the brain to find and read documentation
   for your current question. You can name a node or file, but you do not need
   to know the exact location. See [Research files across nodes](#research-files-across-nodes)
@@ -701,6 +706,12 @@ Cancelling a note save does not prove the note was not saved. Check `/notes`
 before saving it again.
 
 ## Privacy and shared notes
+
+Everyone in your organisation can see who is working on what, and which turns
+everyone is running, by name. The brain takes names from your organisation's
+member list: a display name and a username, no email address. What a turn is
+about (its goal and card titles) appears only where your organisation shares
+running work with the brain. Ask an owner what yours shares.
 
 An explicitly saved note is visible to your organisation. Private conversation
 memory is separate. Do not include passwords, keys or tokens in a question or
