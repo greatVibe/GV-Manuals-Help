@@ -584,6 +584,18 @@ when the brain is back.
 
 ### Tell a node, or start new work on another node
 
+The brain's job is to get your work done with your organisation's nodes,
+repositories, credentials and connectors. Ask in plain words, typed or
+spoken: "get falcon to check whether it can reach the CI/CD servers", "ask
+falcon to see if the build passes", "ok send that to falcon". Follow-ups such
+as "send that to falcon" carry the task you described earlier. When the work
+needs a node to act (run commands, tests or builds, check a service or a
+connection, use a node's credentials or connectors), the brain sends it there:
+to your turn running on that node, or as a new turn when nothing of yours is
+running there. It does not ask you to restate the request or to start a "quick
+check" first. Checks it can answer by reading code, files or tasks itself, it
+answers directly.
+
 - **Tell a running turn something**: "Tell review-node to stop after the tests" goes
   straight to your turn running on review-node, even when review-node is busy with other
   work. Its agent decides how to fit it in. A quick check first confirms you
