@@ -646,6 +646,27 @@ When a run that ran as you finishes, including one the brain started under
 the org policy, the brain can also tell you in Brain Talk. Another member who
 only asked for the work is not told; open the task instead.
 
+## Long searches
+
+Some questions take longer, such as checking all your open tasks against
+recent work. Brain Talk answers in one message. It says what it is doing and
+shows **Working** with the time so far and a **Stop** button. When the search
+finishes, the answer replaces that message, with **Done** and how long it
+took.
+
+It always ends with something:
+
+- the answer, starting with a sentence or two you could read aloud, then a
+  short list by name;
+- or a short note saying why it stopped and how much it had looked at, for
+  example when you stopped it, when your access could not be confirmed, or
+  when it ran out of time. Some notes also name what it found so far.
+
+If nothing arrives, the message says the search ended without a result and
+offers **Ask again**, which sends the same question. Reloading the page or
+coming back later picks the result up in the same conversation. In
+hands-free, the answer is read aloud once; the timer is never spoken.
+
 ## Short delayed checks
 
 A short request such as "Check the review progress again in three minutes"
