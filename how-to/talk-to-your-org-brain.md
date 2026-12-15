@@ -492,6 +492,9 @@ before retrying if you are unsure whether it was sent. Where spoken recovery
 is available, say the exact command “retry saved speech” or “discard saved
 speech”. Other speech leaves the saved words alone. Retrying corrects them
 again; it does not send them automatically.
+If hands-free listening cannot recover, use the on-screen **Retry**, **Edit**
+or **Discard** controls. Saved speech accepts recovery commands, rather than
+new dictation.
 
 ### Change options in the conversation
 

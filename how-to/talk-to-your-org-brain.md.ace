@@ -205,3 +205,5 @@ to matching final release verification; no physical-device success is claimed.
 2026-12-15 owned follow-through (339f1893): document Brain responsibility from dispatch through exact saved-result inspection, original acceptance and continuation/blocker. Reuse existing follow/task IDs without per-check tasks. State source/release gates explicitly; do not publish new behavior before final reviewed implementation and serving proof. Preserve cancellation, Forget, access, audit and human gates.
 
 2026-12-15 ownership compatibility: accepted investigative asks and existing waiting items use the same retained ownership, including after a reply arrives. Correct browser-only quiet-node guidance; distinguish a received answer from assessed goal completion. Keep a missing-original-request blocker explicit and preserve the matching-release publication gate.
+
+2026-12-15 listener recovery: explain bounded hands-free listener recovery and the visible fallback to Retry/Edit/Discard when listening cannot restart. Saved speech remains command-only, browser-local and unsent. Publish only with the matching reviewed speech recovery release.
