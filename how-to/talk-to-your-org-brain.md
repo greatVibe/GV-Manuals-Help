@@ -669,6 +669,25 @@ answers directly.
 - **Want it tracked?** Ask for a task ("Create a task to fix the login bug
   and run it on build-node"). A task shows in the Agenda and records the result.
 
+### The brain owns the follow-through
+
+When you ask the brain to start or steer work, it keeps the original goal
+with that conversation's existing follow item. Sending the message is the
+start of the work. The brain checks progress, reads the saved result and
+compares it with what you asked for before calling the work complete.
+A finished turn or a saved card alone does not prove the goal was met.
+
+You do not need to keep Brain Talk open for those checks. If the result is
+missing, cannot be read or leaves work unfinished, the brain keeps the
+same item open and tells you the blocker and next step. Further work must
+still fit your request and current permissions. A work brief is needed
+where the next start requires one. A hold, stop or approval step stays in
+force.
+
+The brain reuses the existing follow item and any task already linked to
+the work. Progress checks, retries and handoffs do not need a new Agenda
+task. Ask for a task when you want one shared in the Agenda.
+
 ### Answer your turns' questions
 
 Open **Agenda** from the Brain Talk header. It opens over the conversation
