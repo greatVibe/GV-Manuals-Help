@@ -199,3 +199,5 @@ capabilities without promising new relevance routing or unreleased UI behavior.
 Sanitization: new reader prose has no source paths, release pins, hostnames,
 service internals or roadmap promises. Source-driven UI changes remain subject
 to matching final release verification; no physical-device success is claimed.
+
+2026-12-15 final integration design before prose: describe one above-input speech workspace, exact saved-speech recovery commands and progress-readout interruption conditionally on release. Clarify bookend-off optional closing word. Distinguish genuinely unknown job outcome read-only Check again from authoritative terminal Ask again; no completion guarantee or blind resend.

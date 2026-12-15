@@ -472,11 +472,14 @@ on how much you say rather than a promised number of minutes. Your browser
 may still interrupt microphone capture.
 
 With **Finish with my wake word** off, the selected quiet pause can finish
-and send the question once correction succeeds. You can still use the configured closing
-word. Check this option if you expected a pause to send and it keeps listening.
+and send the question once correction succeeds. The configured closing word is
+optional when wake-word listening is enabled. Check this option if you expected
+a pause to send and it keeps listening.
 
 Words are corrected as you talk. **Heard · not corrected** is a provisional
-preview, not the question sent to the brain. Only accepted corrected words
+preview, not the question sent to the brain. Where the updated speech panel is
+available, it sits above the input and holds listening, correction and recovery
+in one place. Only accepted corrected words
 are submitted. Pressing **Send** waits for correction; it does not skip it.
 **Brief listening acknowledgements**, when enabled, mean it is still
 listening. They do not mean your question has been sent or work has started.
@@ -485,7 +488,10 @@ If correction fails, **Speech saved · not sent** means nothing was submitted.
 Use **Retry**, **Edit** or **Discard** to recover. Editing saved speech still
 requires correction before sending. This recovery is temporary in the open
 view; closing or reloading is not a backup. Review any existing question
-before retrying if you are unsure whether it was sent.
+before retrying if you are unsure whether it was sent. Where spoken recovery
+is available, say the exact command “retry saved speech” or “discard saved
+speech”. Other speech leaves the saved words alone. Retrying corrects them
+again; it does not send them automatically.
 
 ### Change options in the conversation
 
@@ -538,7 +544,8 @@ wait, as they do for ordinary hands-free.
 
 This is a prototype and off until you tick **Interrupt while it speaks** under
 **Voice**. With it on, you can talk over a spoken reply instead of waiting for
-it to finish, with **Speak** and **Listen again** or in hands-free. While it can
+it to finish, with **Speak** and **Listen again** or in hands-free. Where supported,
+this includes spoken progress while the answer is still being prepared. While it can
 hear you, the status reads "Speaking · talk to interrupt". With the wake word on in
 hands-free, it reads "say Ember to interrupt" and the word comes first.
 
@@ -776,7 +783,7 @@ shows **Working** with the time so far and a **Stop** button. When the search
 finishes, the answer replaces that message, with **Done** and how long it
 took.
 
-It always ends with something:
+When the result is available, the message shows:
 
 - the answer, starting with a sentence or two you could read aloud, then a
   short list by name;
@@ -784,10 +791,14 @@ It always ends with something:
   example when you stopped it, when your access could not be confirmed, or
   when it ran out of time. Some notes also name what it found so far.
 
-If nothing arrives, the message says the search ended without a result and
-offers **Ask again**, which sends the same question. Reloading the page or
-coming back later picks the result up in the same conversation. In
-hands-free, the answer is read aloud once; the timer is never spoken.
+If the browser cannot verify the outcome, it says so and offers **Check again**.
+That only reads status and saved results; it does not repeat the work. A later
+result can replace the warning in the same message.
+
+When the search is known to have ended without a result, **Ask again** sends
+the question again. Check the outcome before using it. Reopening the same
+conversation can recover a saved result. In hands-free, the answer is read
+aloud once; the timer is never spoken.
 
 ## Short delayed checks
 
