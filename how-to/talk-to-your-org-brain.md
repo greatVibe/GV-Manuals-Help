@@ -666,18 +666,19 @@ answers directly.
   asked for it now; if the check holds it, the reply says why.
 - **Start new work on another node**: "Find another node to do it" or "Get
   build-node to fix the login bug" starts a new turn as you, like typing it into
-  that node's console. It goes to a free node, or to the node you name. It
-  creates no task and shows no card. The line under the answer says
-  **Started on build-node**, or why it could not start. If the reply is lost, it
-  says it could not confirm the start: check the node before asking again.
+  that node's console. It goes to a free node, or to the node you name.
+  Where an existing work brief handles the start, it can create a linked private task that still needs your review.
+  The line under the answer says **Started on build-node**, or why it could
+  not start. Read that receipt to see what happened. If the reply is lost,
+  it says it could not confirm the start: check the node before asking again.
 - **Want it tracked?** Ask for a task ("Create a task to fix the login bug
   and run it on build-node"). A task shows in the Agenda and records the result.
 
 ### The brain owns the follow-through
 
-When you ask the brain to investigate, start or steer work, it keeps the original goal
-with that conversation's existing follow item. Sending the message is the
-start of the work. The brain checks progress, reads the saved result and
+When the brain accepts your request to investigate, start or steer work, it
+keeps the original goal with that conversation's existing follow item.
+Sending the message is the start of the work. The brain checks progress, reads the saved result and
 compares it with what you asked for before calling the work complete.
 A reply, finished turn or saved card alone does not prove the goal was met.
 

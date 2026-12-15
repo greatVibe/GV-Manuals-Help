@@ -207,3 +207,5 @@ to matching final release verification; no physical-device success is claimed.
 2026-12-15 ownership compatibility: accepted investigative asks and existing waiting items use the same retained ownership, including after a reply arrives. Correct browser-only quiet-node guidance; distinguish a received answer from assessed goal completion. Keep a missing-original-request blocker explicit and preserve the matching-release publication gate.
 
 2026-12-15 listener recovery: explain bounded hands-free listener recovery and the visible fallback to Retry/Edit/Discard when listening cannot restart. Saved speech remains command-only, browser-local and unsent. Publish only with the matching reviewed speech recovery release.
+
+2026-12-15 durable start receipt: remove the blanket claim that a new start creates no task. The checked ordinary start path can be retained by an existing work brief and dispatch a linked private ai_then_human task. Explain the receipt and retained human review without requiring a task per status check, retry or handoff. Describe accepted work, not every refused ask, as owned follow-through.
