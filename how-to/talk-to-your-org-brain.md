@@ -631,9 +631,10 @@ conversation. A refusal says why the message was not sent. If delivery
 could not be confirmed, it may have reached the node: check before sending
 again. A timeout or **Stop waiting** does not prove nothing happened.
 
-A quiet node can trigger a follow-up while Brain Talk is open. If no answer
-arrives, open the node or ask for a status check. A status question does not
-grant permission to change files or widen another person's work. Someone
+A quiet node remains on the brain's follow list. The brain checks the accepted
+request without needing Brain Talk to stay open and keeps a missing reply or
+result visible as unfinished work. A status question does not grant permission
+to change files or widen another person's work. Someone
 else's running turn can require their opt-in and cannot receive work
 instructions merely because you can see the node.
 
@@ -671,11 +672,11 @@ answers directly.
 
 ### The brain owns the follow-through
 
-When you ask the brain to start or steer work, it keeps the original goal
+When you ask the brain to investigate, start or steer work, it keeps the original goal
 with that conversation's existing follow item. Sending the message is the
 start of the work. The brain checks progress, reads the saved result and
 compares it with what you asked for before calling the work complete.
-A finished turn or a saved card alone does not prove the goal was met.
+A reply, finished turn or saved card alone does not prove the goal was met.
 
 You do not need to keep Brain Talk open for those checks. If the result is
 missing, cannot be read or leaves work unfinished, the brain keeps the
@@ -683,6 +684,10 @@ same item open and tells you the blocker and next step. Further work must
 still fit your request and current permissions. A work brief is needed
 where the next start requires one. A hold, stop or approval step stays in
 force.
+
+Existing waiting items use that same follow-through. If the brain cannot recover
+the original request, it keeps the item open and names that missing information
+instead of guessing the goal or creating another task.
 
 The brain reuses the existing follow item and any task already linked to
 the work. Progress checks, retries and handoffs do not need a new Agenda
