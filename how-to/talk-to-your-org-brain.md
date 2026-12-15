@@ -79,8 +79,10 @@ Where recent-image follow-ups are enabled, the brain may reuse the latest
 validated images from this private conversation for up to 30 minutes.
 Reading them does not extend that time, and restarting the brain loses
 them. A reply can show when that reuse expires. A follow-up using retained
-images can answer about the picture; it cannot use tools, change work or
-pass the old attachment to a node. Reattach the image for a new handoff.
+images can answer about the picture. Where supported, the brain can also read
+private sources you can already access. Image reuse cannot change work or pass
+the old attachment to a node. Reattach the image for a new handoff. The image
+itself gives no permission to read a source or take an action.
 Where supported, a separate current typed request can continue without the
 retained images or conversation text derived from them after its independence
 is checked. A request that still depends on the pictures keeps the image
@@ -444,26 +446,75 @@ check the file or task first.
 ## Talk and listen
 
 Open **Options** and tick **Talk and listen** under **Voice**. Set it up while
-parked: it is not for use while driving.
+parked: it is not for use while driving. Starting microphone capture still
+needs your tap or click.
 
 - **Speak** in the message box listens for one question.
 - **Hands-free**: double tap (or double click) an empty part of the
-  conversation. Brain Talk listens, sends when you pause, reads the reply and
-  listens again. Say "stop", press **Escape** or double tap again to end it.
+  conversation. Brain Talk listens, reads the reply and listens again. Say
+  "stop", press **Escape** or double tap again to end it.
 - Your browser turns speech into text. In most browsers its speech service
-  hears the audio, not greatVibe. greatVibe receives only the text you send.
+  hears the audio. greatVibe receives the recognized text for correction
+  before the corrected question is sent to the brain.
+
+### Take your time
+
+**Finish with my wake word** (bookend mode) is on by default. With it on, a
+pause does not send your question. Finish by saying your configured wake word as a closing phrase,
+or press **Send**. With the default word, for example: "Ember, help me plan
+this work … Ember." Opening with the word is needed only when wake-word
+listening is enabled and you are outside a follow-up window.
+
+You can keep talking across short pauses. Say "I'm still speaking", "I'm
+still thinking" or "I'm still talking" to hold the question until you close
+it explicitly. Capture supports up to 24,000 characters, so length depends
+on how much you say rather than a promised number of minutes. Your browser
+may still interrupt microphone capture.
+
+With **Finish with my wake word** off, the selected quiet pause can finish
+and send the question once correction succeeds. You can still use the configured closing
+word. Check this option if you expected a pause to send and it keeps listening.
+
+Words are corrected as you talk. **Heard · not corrected** is a provisional
+preview, not the question sent to the brain. Only accepted corrected words
+are submitted. Pressing **Send** waits for correction; it does not skip it.
+**Brief listening acknowledgements**, when enabled, mean it is still
+listening. They do not mean your question has been sent or work has started.
+
+If correction fails, **Speech saved · not sent** means nothing was submitted.
+Use **Retry**, **Edit** or **Discard** to recover. Editing saved speech still
+requires correction before sending. This recovery is temporary in the open
+view; closing or reloading is not a backup. Review any existing question
+before retrying if you are unsure whether it was sent.
+
+### Change options in the conversation
+
+You can type a short, direct command such as:
+
+- "What are my settings?"
+- "Set my wake word to Ember"
+- "Turn bookend mode off"
+- "Turn brief acknowledgements off"
+- "Set speaking speed to normal"
+
+When speaking a settings command, finish the whole command explicitly with
+your configured closing word or **Send**. A quoted example, restored message,
+image or the brain's answer does not change your settings. If a reading voice
+is unavailable or its name is ambiguous, choose it in **Options**. Commands
+do not bypass the tap needed to start the microphone or the confirmation for
+**Forget**.
 
 ### Wake word
 
 Leaving hands-free on all day? Turn on **Wake word** under **Voice**. It is off
-until you turn it on. The default word is "mochi", and you can choose one to
+until you turn it on. The default word is "Ember", and you can choose one to
 three words of your own.
 
-- Start with the word and ask in the same breath: "Mochi, what's on today?"
-  sends "what's on today?" with no extra wait. A short tone confirms it heard
-  the word.
+- Start with the word and ask in the same breath: "Ember, what's on today?"
+  starts the question. With bookend mode on, close it with "Ember" or **Send**.
+  A short tone confirms it heard the opening word.
 - Anything said without the word first is ignored. It never reaches the
-  message box and is never sent. A mention mid-sentence ("I asked mochi
+  message box and is never sent. A mention mid-sentence ("I asked Ember
   yesterday") does not count.
 - After a spoken reply to your own question you get a short **Follow-up
   window** (8 seconds by default) where the next question needs no wake word.
@@ -471,7 +522,8 @@ three words of your own.
   do not open the window, so talk after them still needs the word.
 - With the wake word on, hands-free reads every brain message aloud: replies
   to typed questions too, greetings, check-ins and catch-up updates. Messages
-  wait their turn and never cut each other off. Only listening needs the word.
+  wait their turn and never cut each other off. The opening word controls
+  listening; bookend mode separately controls how you finish a question.
 - Its own replies never wake it.
 - While it waits, hands-free does not switch itself off after five quiet
   minutes. Stop, "stop", **Escape** and a double tap still end it.
@@ -488,15 +540,16 @@ This is a prototype and off until you tick **Interrupt while it speaks** under
 **Voice**. With it on, you can talk over a spoken reply instead of waiting for
 it to finish, with **Speak** and **Listen again** or in hands-free. While it can
 hear you, the status reads "Speaking · talk to interrupt". With the wake word on in
-hands-free, it reads "say mochi to interrupt" and the word comes first.
+hands-free, it reads "say Ember to interrupt" and the word comes first.
 
 - "stop" stops everything. "hold on" pauses and "carry on" or "continue"
   picks up from the sentence it was on.
 - On phones and in Safari the browser cannot keep its own voice out of the
   microphone. There, talking over a reply only stops it: it says "Go ahead."
   and you ask your question then. A short phrase or a noise does nothing.
-- Desktop Chrome can listen through an echo-cancelled microphone and takes
-  your question straight away when it can. A headset helps everywhere.
+- Desktop Chrome may listen through an echo-cancelled microphone and take
+  your question while it speaks. This depends on your browser and audio setup.
+  A headset can help; successful interruption is not guaranteed.
 - If the status reads "can't listen while speaking on this browser", your
   browser refused to listen during speech. The reply still finishes and
   listening starts after it as usual.
