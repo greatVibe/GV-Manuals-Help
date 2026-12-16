@@ -1,0 +1,10 @@
+file: how-to/message-people-in-brain-talk.md
+created: 2026-12-16
+consumers: [people using Brain Talk, agents answering help questions]
+produces: [public guide to Brain Talk person-to-person messaging, replies, receipts, presence and groups]
+purpose: Explain the org-brain messaging pilot in plain words, including what is never sent and what each receipt state means.
+gotchas:
+  - Messaging is a per-organisation pilot switch; the guide says how to tell it is off.
+  - Receipts are honest states (delivered is not read; done is not verified).
+history:
+  - 2026-12-16: created (turn 8fb8d49b) with the brain messaging pilot.
