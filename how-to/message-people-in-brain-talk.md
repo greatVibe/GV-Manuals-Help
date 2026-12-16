@@ -17,7 +17,10 @@ Start the line with who it is for:
 
 - `tell Sophia the build is green`
 - `message Sophia: can you review the plan?`
-- `@Sophia have you seen this?` (type `@` and the name)
+- `@Sophia have you seen this?` (type `@`: a list of people and nodes
+  appears as you type, each with their picture and a status dot. Pick one
+  with the arrow keys and Enter, Tab, or a tap. Picking only fills in the
+  name; nothing is sent until you send the line.)
 - `at Sophia, can you check the doc` (useful when speaking)
 - `Sophia, have you seen this?` (only when the rest asks or tells her something)
 - `@Sophia @David standup moved to 10` (several people)
@@ -38,8 +41,15 @@ and tells you it did. It never sends your whole conversation.
 
 ## Read and reply
 
-A message from someone appears in your Brain Talk with a **Message** label.
-It waits for you while you are away.
+A message from someone appears in your Brain Talk as a card with their
+picture, their name, a status dot and the message. It waits for you while you
+are away. Names of people and nodes in your prompts and in the brain's
+answers show the same way: picture or node icon, status dot and full name.
+
+- **Reply** on the card starts your line with `reply: `. Finish it and send.
+- **Forward** quotes the message in your next line and opens the list of
+  people and nodes. Pick who should get it, add a note if you like, and send.
+  Neither button sends anything by itself.
 
 - `reply: sounds good` answers the latest message to you. If several people
   are waiting for a reply, the brain asks which one.
@@ -63,9 +73,11 @@ one of:
 
 ## See who is around
 
-Ask `who's online?` or `is Sophia online?`. The brain only knows who has
-Brain Talk open or used it recently. "Unknown" does not mean offline, and
-messages are kept either way. You can set `set my status to busy for 2
+Ask `who's online?` or `is Sophia online?`, or type `@` and look at the
+dots. Green means online: they have greatVibe open now. Amber means away:
+they used Brain Talk in the last 15 minutes. Red means offline: there is no
+sign of them right now. Messages are kept either way and reach them when
+they next open Brain Talk. You can set `set my status to busy for 2
 hours` or `clear my status`; a status always expires.
 
 ## Groups

@@ -8,3 +8,6 @@ gotchas:
   - Receipts are honest states (delivered is not read; done is not verified).
 history:
   - 2026-12-16: created (turn 8fb8d49b) with the brain messaging pilot.
+
+- 2026-12-16 (turn b915c838): @ picker (list, picture, status dot, arrow keys/Enter/Tab/tap, nothing sent) and the dot colours (online green, away amber, offline red; no sign = offline). Commit only after the release is live.
+- 2026-12-16 (turn b915c838): message cards (picture, name, status dot), name chips in prompts and answers, Reply and Forward on the card. Commit after the release is live.
