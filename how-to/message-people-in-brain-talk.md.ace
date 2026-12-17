@@ -12,3 +12,4 @@ history:
 - 2026-12-16 (turn b915c838): @ picker (list, picture, status dot, arrow keys/Enter/Tab/tap, nothing sent) and the dot colours (online green, away amber, offline red; no sign = offline). Commit only after the release is live.
 - 2026-12-16 (turn b915c838): message cards (picture, name, status dot), name chips in prompts and answers, Reply and Forward on the card. Commit after the release is live.
 - 2026-12-17 (turn 9fbf8182): Message sent card and Message to header, pictures in messages (up to 4, about 2 MB in total, recipients only), messages arrive in seconds, people and nodes on the right, rich text, Share on brain answers. Commit after the release is live.
+- 2026-12-17 (turn 9fbf8182, owner: too busy): one-line Sent to confirmation; shared brain answers arrive as the brain's message marked Forwarded by. Commit after the release is live.

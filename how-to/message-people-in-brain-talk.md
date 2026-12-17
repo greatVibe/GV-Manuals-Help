@@ -25,10 +25,10 @@ Start the line with who it is for:
 - `Sophia, have you seen this?` (only when the rest asks or tells her something)
 - `@Sophia @David standup moved to 10` (several people)
 
-The brain answers with a **Message sent** card: who received it, shown with
-their picture and status dot, and what was sent. Spoken aloud, it is the
-same short sentence ("Sent to Sophia: …"). Your own line shows **Message to**
-and the people it went to above what you wrote.
+The brain confirms with one short line, **✓ Sent to** and who received it,
+with their picture and status dot. Spoken aloud, it is the same short
+sentence ("Sent to Sophia: …"). Your own line shows **Message to** and the
+people it went to above what you wrote.
 
 To send pictures, attach them to the line (up to 4 JPEG, PNG or WebP images,
 about 2 MB in total) and start it with who it is for, as above. Only the people you
@@ -64,7 +64,10 @@ answers show the same way: picture or node icon, status dot and full name.
   Neither button sends anything by itself.
 - **Share** under any brain answer does the same for the brain's answer:
   it quotes the answer and opens the list of people and nodes, so you can
-  pass it on. Only the quoted answer goes with your message.
+  pass it on. The person sees it as the brain's message, on the left, marked
+  **Forwarded by** you with your note, so they can act on it. Only the
+  quoted answer goes with your message. Text you type yourself is never shown
+  as the brain's words.
 
 - `reply: sounds good` answers the latest message to you. If several people
   are waiting for a reply, the brain asks which one.
