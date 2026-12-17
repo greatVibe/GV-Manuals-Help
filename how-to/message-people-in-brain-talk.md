@@ -2,14 +2,13 @@
 
 Brain Talk can pass a message to someone in your organisation. You stay in
 your own conversation and they stay in theirs. Only the message you send,
-and their reply, is shared. Your private questions, drafts and the brain's
-answers to you are never forwarded.
+and their reply, is shared. You can also choose to forward a saved brain
+answer or copy the completed answer to selected people or nodes with **Cc**. Your
+private questions, drafts and conversation history stay private.
 
 Messaging is being piloted. If the brain answers a "tell…" line as a normal
 question, messaging is not switched on for your organisation yet. Both people
-need to open Brain Talk on the same organisation's brain. Someone whose
-account is hosted in another region cannot open that brain yet, so their
-messages wait until they can.
+need to open Brain Talk for the same organisation.
 
 ## Send a message
 
@@ -25,17 +24,24 @@ Start the line with who it is for:
 - `Sophia, have you seen this?` (only when the rest asks or tells her something)
 - `@Sophia @David standup moved to 10` (several people)
 
-The brain confirms with one short line, **✓ Sent to** and who received it,
-with their picture and status dot. Spoken aloud, it is the same short
-sentence ("Sent to Sophia: …"). Your own line shows **Message to** and the
-people it went to above what you wrote.
+Your message stays in your own message bubble. Small ticks beneath it show
+its saved delivery state: one grey tick means sent, two grey ticks mean
+delivered, and two blue ticks mean read. Delivered does not mean read.
+If sending fails, Brain Talk shows the error so you can retry.
 
 To send pictures, attach them to the line (up to 4 JPEG, PNG or WebP images,
 about 2 MB in total) and start it with who it is for, as above. Only the people you
-send it to can see the images. An ordinary question with a picture still
-goes to the brain as before.
+send it to can see the images. A new message or reply can include a short AI
+description of each picture, up to 240 characters. The description is separate
+from what you wrote and may be wrong. If a description is unavailable, Brain
+Talk says so and still delivers the picture. An ordinary question with a picture
+still goes to the brain as before.
 
-Nothing is sent when:
+Start a node request with `@` and choose the node. It follows the usual work
+and approval path. Choosing a node never sends the rest of your private
+conversation.
+
+No person-to-person message is sent when:
 
 - the line only talks about someone ("what should I tell Sophia?",
   "draft a message to Sophia");
@@ -45,8 +51,19 @@ Nothing is sent when:
 - the name is a node. Work for a node goes through the usual request path
   and its approval gates.
 
-If your message says "this" or quotes a reply, the brain includes that text
-and tells you it did. It never sends your whole conversation.
+If your message says "this" or quotes a reply, the included text appears as
+quoted context with the message. It never sends your whole conversation.
+
+## Open a picture or document
+
+Click or tap an image thumbnail to open it, including pictures still in your
+draft, pictures you sent and pictures you received. You can also focus a
+thumbnail and press Enter or Space. Choose **Zoom 2×**, **Fit image**, or
+**Close**. Escape closes the image and returns focus to the thumbnail.
+
+For a document the brain has opened from a node, tap its page preview to expand
+it. The attachment picker currently accepts JPEG, PNG and WebP pictures. It
+does not accept PDF, Word or other document files as message attachments.
 
 ## Read and reply
 
@@ -59,22 +76,68 @@ the node's name. Messages wait for you while you are away. Names of people and n
 answers show the same way: picture or node icon, status dot and full name.
 
 - **Reply** on the card starts your line with `reply: `. Finish it and send.
-- **Forward** quotes the message in your next line and opens the list of
-  people and nodes. Pick who should get it, add a note if you like, and send.
-  Neither button sends anything by itself.
-- **Share** under any brain answer does the same for the brain's answer:
-  it quotes the answer and opens the list of people and nodes, so you can
-  pass it on. The person sees it as the brain's message, on the left, marked
-  **Forwarded by** you with your note, so they can act on it. Only the
-  quoted answer goes with your message. Text you type yourself is never shown
-  as the brain's words.
+- **Forward** on a message opens **Forward message**. Forwarding a brain
+  answer opens **Forward Brain answer**. Both let you find and select people,
+  then add a note in **Add a note (optional)**. Choose **Forward** to send, or
+  **Cancel forward** to return. Opening the picker sends nothing.
 
 - `reply: sounds good` answers the latest message to you. If several people
   are waiting for a reply, the brain asks which one.
 - To answer a specific message, use **Reply** on it and start your text with
-  `reply:`, or start the line with the person's name (`@Johnathon thanks`).
+  `reply:`, or start the line with the person's name (`@Jordan thanks`).
 - Anything else you write, even under **Reply**, stays a private question to
   the brain, so you can ask what a message means without sending that.
+
+## Forward a saved message or brain answer
+
+Forward keeps the saved source intact. A brain answer carries its full retained
+answer and saved sources. A message carries its body, included context and
+pictures. You choose people rather than nodes, and your optional note stays
+separate from the source. You cannot add new pictures while forwarding.
+
+A forwarded brain answer appears as a Brain card in the recipient's Brain Talk,
+marked **Forwarded by** you. Your note is identified as yours.
+Forwarding an answer does not include the original private question or the
+conversation that led to it. Forwarding pictures preserves any saved image
+descriptions without asking the AI to describe them again.
+
+You can ask your brain to search your retained transcript for a received
+message or forwarded answer. It uses only the copy shared with you, checks
+that you still have access, and treats the words as quoted information. It
+does not receive the sender's private conversation or permission to act.
+
+If the full source is no longer available, Forward refuses to send rather than
+passing on a shortened answer. Older answers without a retained shareable source
+cannot use this Forward action. A failed send keeps your note and selected people
+so you can retry. **Forward saved for** confirms that the forward was saved;
+it does not mean the people have read it.
+
+## Copy your next answer with Cc
+
+Choose **Cc** before sending an ordinary question. Select the people or nodes
+who should receive the completed answer. The button shows **Cc (N)** for your selection;
+**Clear Cc** removes it. This choice applies to one submitted question, then
+resets.
+
+Only an ordinary answer that has completed and been saved is copied. Your
+prompt, pictures attached to that prompt and conversation history stay private.
+Partial answers, progress updates,
+work proposals and answers that continue as a job are not copied automatically.
+For a delayed answer, wait for the saved result and use **Forward** to share
+it with people.
+
+**Copied answer to** confirms the copy was saved for the selected people. If a
+copy fails, Brain Talk keeps a retry action.
+
+For nodes, Brain Talk shows a separate state for each selection: queued,
+awaiting approval, work accepted, not accepted, or outcome unknown. Choose
+**Refresh Cc status** to check the same copy. An accepted request does not
+mean the work is finished or the answer has been read.
+
+A node can review the shared answer and reply into the exchange. The answer
+stays quoted information. Its contents do not grant permission to change
+files, deploy or carry out instructions. Normal access and approval checks
+still apply.
 
 ## Check on a message
 

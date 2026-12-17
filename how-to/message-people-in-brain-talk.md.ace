@@ -6,6 +6,9 @@ purpose: Explain the org-brain messaging pilot in plain words, including what is
 gotchas:
   - Messaging is a per-organisation pilot switch; the guide says how to tell it is off.
   - Receipts are honest states (delivered is not read; done is not verified).
+  - This branch stays unpublished until the matching Forward, Cc and image-description release is verified.
+  - Forward shares a retained source with people; it does not quote editable text into a node request.
+  - Cc is one-prompt selection and copies only an ordinary completed, durably saved answer.
 history:
   - 2026-12-16: created (turn 8fb8d49b) with the brain messaging pilot.
 
@@ -13,3 +16,30 @@ history:
 - 2026-12-16 (turn b915c838): message cards (picture, name, status dot), name chips in prompts and answers, Reply and Forward on the card. Commit after the release is live.
 - 2026-12-17 (turn 9fbf8182): Message sent card and Message to header, pictures in messages (up to 4, about 2 MB in total, recipients only), messages arrive in seconds, people and nodes on the right, rich text, Share on brain answers. Commit after the release is live.
 - 2026-12-17 (turn 9fbf8182, owner: too busy): one-line Sent to confirmation; shared brain answers arrive as the brain's message marked Forwarded by. Commit after the release is live.
+
+- 2026-12-17 (turn f8e2ece6): Design before prose: replace Share/quoted forwarding with the context-sensitive Forward picker, optional separate note, preserved answer sources or message context/images, and refusal when a full retained source is unavailable. Document one-prompt Cc, retryable failures, private question/history boundaries, short optional image descriptions and unsupported node image/Cc delivery. Build on the prior draft; hold main publication for release verification.
+
+2026-12-17 final review design: remove the redundant explanation promised after an ordinary contextual send. State that quoted context is shown with the message. Older answers without a retained shareable source cannot use typed Forward; do not promise retroactive source reconstruction.
+
+# Source and sanitization review
+- Audience: people sending messages, forwarding a saved answer or selecting Cc in Brain Talk.
+- Source: reviewed product behavior and final composer labels supplied by the implementation owners. Internal mechanisms are rewrite-only and excluded from public prose.
+- Public target: how-to/message-people-in-brain-talk.md.
+- Source risk: high for private implementation detail; reuse only visible labels, user actions, privacy limits and failure behavior.
+- Excluded: deployment details, local paths, source code, routes, credentials, organisation records and private examples.
+- Review decision: prepare on a nonrelease branch; exact final prose must pass SANITIZATION.md before commit, with publication held until the matching release is verified.
+- Review correction: omit recipient brain recall until its backend behavior is independently verified. This guide currently promises only the received Brain Talk card.
+
+2026-12-17 f8e2 design before prose: add click/Enter/Space image viewing for draft, sent and received pictures, Fit/Zoom/Close controls, and distinguish existing node-document page previews from image-only composer attachments. Document recipient recall as private quoted data after backend tests, with source access rechecked and no permission to act. Hold publication until release proof.
+
+2026-12-17 f8e2 owner steer design before prose: pure person sends show small accepted/delivered/read receipt ticks beneath the original message rather than a separate assistant confirmation. Blue means read only with saved read evidence. Keep errors and retry visible. Message cards use their final presentation on first paint. Node work remains tracked and subject to existing authority gates; update node instructions only after implementation proof.
+
+2026-12-17 f8e2 prose correction: remove the obsolete regional-account limitation after current public regional TLS verification. Keep same-organisation membership requirement; no promise of end-to-end cross-region messaging until live two-person acceptance.
+
+2026-12-17 node-Cc design before prose: Cc explicitly selects people or nodes for one saved completed answer. Describe per-node queued, awaiting approval, accepted, refused or unknown status and same-send refresh. Node review/reply treats the source as quoted information, without edit or deployment permission. Forward remains people-only. Node backend/reply and release verification remain publication gates.
+
+2026-12-17 f8e2 review wording: distinguish person-message refusal from ordinary node requests; delayed answers Forward only to people; node Cc review/reply remains scoped to informational content.
+
+2026-12-17 f8e2 final wording design: use a neutral fictional name in reply examples; explicitly state that Cc excludes pictures attached to the private question, because it copies only the saved answer.
+
+2026-12-17 09:37 owner timeout steer: save the completed draft on its nonrelease branch now; this supersedes earlier commit-after-release notes. Publication/merge to main remains held until the matching feature release is verified. Current contract includes tested private quoted recall and node Cc review/reply; historical omission/unsupported-Cc notes above describe earlier drafts. Final prose was read against the source behavior and SANITIZATION.md before commit.
