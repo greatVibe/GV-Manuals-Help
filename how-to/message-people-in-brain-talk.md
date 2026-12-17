@@ -25,8 +25,17 @@ Start the line with who it is for:
 - `Sophia, have you seen this?` (only when the rest asks or tells her something)
 - `@Sophia @David standup moved to 10` (several people)
 
-The brain answers with who received it and what was sent. Nothing is sent
-when:
+The brain answers with a **Message sent** card: who received it, shown with
+their picture and status dot, and what was sent. Spoken aloud, it is the
+same short sentence ("Sent to Sophia: …"). Your own line shows **Message to**
+and the people it went to above what you wrote.
+
+To send pictures, attach them to the line (up to 4 JPEG, PNG or WebP images,
+2 MB each) and start it with who it is for, as above. Only the people you
+send it to can see the images. An ordinary question with a picture still
+goes to the brain as before.
+
+Nothing is sent when:
 
 - the line only talks about someone ("what should I tell Sophia?",
   "draft a message to Sophia");
@@ -41,15 +50,21 @@ and tells you it did. It never sends your whole conversation.
 
 ## Read and reply
 
-A message from someone appears in your Brain Talk as a card with their
-picture, their name, a status dot and the message. It waits for you while you
-are away. Names of people and nodes in your prompts and in the brain's
+A message from someone appears in your Brain Talk within a few seconds while
+Brain Talk is open. It shows as their card, on the right like your own lines,
+with their picture, name, status dot, the message (bold, lists and links
+show as written) and any pictures they sent. Only the brain's own answers sit
+on the left. A node's own reply to a request also shows on the right with
+the node's name. Messages wait for you while you are away. Names of people and nodes in your prompts and in the brain's
 answers show the same way: picture or node icon, status dot and full name.
 
 - **Reply** on the card starts your line with `reply: `. Finish it and send.
 - **Forward** quotes the message in your next line and opens the list of
   people and nodes. Pick who should get it, add a note if you like, and send.
   Neither button sends anything by itself.
+- **Share** under any brain answer does the same for the brain's answer:
+  it quotes the answer and opens the list of people and nodes, so you can
+  pass it on. Only the quoted answer goes with your message.
 
 - `reply: sounds good` answers the latest message to you. If several people
   are waiting for a reply, the brain asks which one.
