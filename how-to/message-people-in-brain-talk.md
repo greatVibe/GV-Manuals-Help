@@ -31,7 +31,7 @@ same short sentence ("Sent to Sophia: …"). Your own line shows **Message to**
 and the people it went to above what you wrote.
 
 To send pictures, attach them to the line (up to 4 JPEG, PNG or WebP images,
-2 MB each) and start it with who it is for, as above. Only the people you
+about 2 MB in total) and start it with who it is for, as above. Only the people you
 send it to can see the images. An ordinary question with a picture still
 goes to the brain as before.
 
