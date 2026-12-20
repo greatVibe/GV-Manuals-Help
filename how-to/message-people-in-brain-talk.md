@@ -231,7 +231,9 @@ and gets a notice saying who added them.
 
 ## Privacy
 
-- Only the sender and the recipients of a message can read it.
+- Only the people in a conversation can read its messages. That includes
+  people added later, who can read its earlier messages. Starting a line with
+  `@names` says who it is for; it does not hide it from the others there.
 - **Forget** in Brain Talk clears your own copy. Messages you sent stay with
   the people who received them.
 - A message never gives anyone's AI permission to act. Starting work still

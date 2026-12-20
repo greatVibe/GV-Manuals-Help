@@ -111,7 +111,8 @@ the photos: "@build-node fix the layout in this screenshot". Only your typed
 words become the work; text inside a picture never does. The work starts first
 (**Started on build-node**), then a second line follows the photos:
 **Sending your 2 photos to build-node…**, then **Sent 2 photos to build-node.**
-when the node confirms them. If they cannot go, the line says why, for example
+when the node confirms them. Go by this line, not the wording of the
+brain's reply. If they cannot go, the line says why, for example
 that the node can't receive photos yet, the work didn't start running in time,
 you muted the brain there, or too many photo handoffs are in flight. If Brain
 Talk cannot confirm within about two and a half minutes, it says so; the photos
@@ -408,15 +409,15 @@ Brain Talk also shows these under an answer:
 - **Diagrams and tables:** the brain can draw one diagram or table under
   an answer. Every fact in it must come from the answer's sources. Use the
   expand button for full screen.
-- **Node settings:** ask "what credentials does tui have?" and the brain
+- **Node settings:** ask "what credentials does build-node have?" and the brain
   lists a node's credentials, connectors or servers by name, type and
   state. It never shows secret values, tokens or full URLs. You need read
   access to that node. The card's button opens that node's Settings card.
   For servers, see [Web apps on your nodes](#web-apps-on-your-nodes).
 - **Nodes it could not check:** a node that is offline, or that has nothing
   to list, is not an error. Brain Talk shows one quiet line with the node
-  names, such as "Not checked: MacMini is offline." or "No servers on Tui
-  and Falcon." Only a change you asked for that failed, such as a save,
+  names, such as "Not checked: test-node is offline." or "No servers on build-node
+  and review-node." Only a change you asked for that failed, such as a save,
   shows as a problem.
 
 You can also say or type:
@@ -427,7 +428,7 @@ You can also say or type:
 
 ### Web apps on your nodes
 
-Ask "what servers are running on Lion?" and the servers card lists that
+Ask "what servers are running on review-node?" and the servers card lists that
 node's apps, running web apps first, each with its port. Built-in terminal
 tools such as htop or tmux are hidden behind a "built-in utilities hidden"
 line; ask for them if you want them. Servers from several nodes share one
@@ -726,9 +727,9 @@ when the brain is back.
 
 The brain's job is to get your work done with your organisation's nodes,
 repositories, credentials and connectors. Ask in plain words, typed or
-spoken: "get falcon to check whether it can reach the CI/CD servers", "ask
-falcon to see if the build passes", "ok send that to falcon". Follow-ups such
-as "send that to falcon" carry the task you described earlier. When the work
+spoken: "get build-node to check whether it can reach the CI/CD servers", "ask
+build-node to see if the build passes", "ok send that to build-node". Follow-ups such
+as "send that to build-node" carry the task you described earlier. When the work
 needs a node to act (run commands, tests or builds, check a service or a
 connection, use a node's credentials or connectors), the brain sends it there:
 to your turn running on that node, or as a new turn when nothing of yours is
