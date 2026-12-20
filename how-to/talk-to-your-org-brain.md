@@ -99,14 +99,33 @@ research, and a question with an image never starts a web search. Legacy public-
 are refused. An image question cannot be saved as a delayed check. Text in
 an image is evidence, never a request or permission to act.
 
-To send photos to a node, type an explicit request naming your own running
-turn's node and attach the photos. The node must support image handoff.
-A **Sent your message** receipt means delivery was accepted; it does not
-prove the agent has read or used the images. If delivery could not be
-confirmed, another copy is not sent automatically: check before resending.
-Unsupported handoff is refused without silently sending text alone.
-Photos cannot be forwarded to a new turn: start work there first, then send
-the message and photos. Correct or remove a refused image before resending.
+To send photos to a turn already running on a node, type an explicit request
+naming that node and attach the photos. The node must support image handoff.
+**Sent your message and photo** (or **and N photos**) means delivery was
+accepted; it does not prove the agent has read or used the images. If delivery
+could not be confirmed, another copy is not sent automatically: check before
+resending. Unsupported handoff is refused without silently sending text alone.
+
+To start new work with photos, type the request with the node's name and attach
+the photos: "@build-node fix the layout in this screenshot". Only your typed
+words become the work; text inside a picture never does. The work starts first
+(**Started on build-node**), then a second line follows the photos:
+**Sending your 2 photos to build-node…**, then **Sent 2 photos to build-node.**
+when the node confirms them. If they cannot go, the line says why, for example
+that the node can't receive photos yet, the work didn't start running in time,
+you muted the brain there, or too many photo handoffs are in flight. If Brain
+Talk cannot confirm within about two and a half minutes, it says so; the photos
+are never sent again automatically. Up to four photos go with one start.
+
+To ask a node about a picture rather than start work, address it and ask:
+"@build-node what's in this image?" or "@build-node can you see this?". The
+question and photo go to the node as a conversation, and its reply appears in
+the conversation, even when the node has nothing running. A request that orders
+work ("@build-node, fix what this shows") starts work instead.
+
+A photo you sent earlier that has nothing to do with a later typed request no
+longer stops the brain from starting work for that request. Correct or remove a
+refused image before resending.
 
 ## Conversation memory and scopes
 
@@ -457,6 +476,51 @@ needs your tap or click.
   hears the audio. greatVibe receives the recognized text for correction
   before the corrected question is sent to the brain.
 
+### Take a photo or screenshot
+
+Say or type "take a photo", "take a picture", "take an image" or "take a
+screenshot". Add your question in the same breath: "take a photo and tell me
+what this cable is". Brain Talk takes one still and puts it with your question.
+It never records video or sound.
+
+Turn it on first in **Options**, next to the microphone setting:
+
+- **Allow camera** and **Allow screen sharing** are off until you turn them on.
+  Turning one off cancels a photo or screenshot that has not been sent yet.
+  Your browser asks for permission the first time.
+- Choose a camera, or **Front camera** or **Back camera**. Phones use the back
+  camera unless you choose otherwise. Say "switch camera", "use the front
+  camera" or "selfie camera", or tap **Use front camera** / **Use back camera**.
+  If the camera you chose is missing, nothing is captured; another camera is
+  never used instead.
+- **Send images**: **Preview first** (the default) shows the still with
+  **Send**, **Retake** and **Discard**. **Send right away** sends a camera still
+  with your question at once.
+
+Screenshots always show a preview, whatever the setting. In the preview, use
+**Crop** to cut the picture down and **Hide** to draw black boxes over anything
+you don't want to send; **Undo** and **Reset** take edits back. Only the edited
+picture leaves your browser. Say "send it", "retake" or "discard" while a
+preview is showing.
+
+For a screenshot, tap **Choose what to share** and pick a window or screen in
+your browser's own picker. When you typed the words and pressed Enter or
+clicked, the picker opens at once. Most phone browsers cannot capture the
+screen for a website. On Android, take a screenshot with the phone's buttons,
+tap **Share** and choose greatVibe; it opens in Brain Talk's preview and waits
+for you to attach it. On iPhone, take a screenshot, then tap **Choose the
+screenshot**. On a Mac, if Chrome shows a black picture or refuses, turn on
+Google Chrome under System Settings > Privacy & Security > Screen & System
+Audio Recording and restart Chrome.
+
+The brain can ask your browser for one photo or screenshot when your own words
+asked for one. Brain Talk shows the request first. Nothing is captured without
+your tap or your words, and a still never moves to another conversation.
+
+After you send a still, the strip says it was sent and then whether the brain
+confirmed receiving it. **Options** also shows whether the chosen brain model
+accepts images.
+
 ### Take your time
 
 **Finish with my wake word** (bookend mode) is on by default. With it on, a
@@ -604,6 +668,18 @@ signed-in session. Its details fold away under the result.
 - On a confirm card, cancelling a task, pausing a schedule and raising a
   priority take one tap. Creating a task, a sprint rollover and a permanent
   delete take two.
+- **Edit a task in your own words.** "Add a step to the release checklist task
+  to update the docs", "Comment on the login bug task that it's fixed on
+  staging" or "Tick the first step of the import task" changes the task you
+  named at once, with your permissions, and Brain Talk shows what changed. A
+  how-to question ("how do I edit a task?") changes nothing. The edit waits
+  for your tap instead when the brain read other people's messages or your
+  earlier conversation to work out the change, or when the brain suggested
+  the edit itself rather than you asking for it.
+- **Tidy up.** "Cancel the two duplicate import tasks" or "Clear what you're
+  waiting on for the login bug" applies only to the tasks and **Waiting on**
+  items your words name. Each **Waiting on** row says what you asked for, and a
+  typed cancel shows one line saying what it cancelled.
 
 **Under the org policy.** If you are the policy's steward, or you are an
 organisation owner or admin, a run it covers can start without your
@@ -667,6 +743,11 @@ answers directly.
 - **Start new work on another node**: "Find another node to do it" or "Get
   build-node to fix the login bug" starts a new turn as you, like typing it into
   that node's console. It goes to a free node, or to the node you name.
+  If you don't name a node, the brain picks one that has the repository the
+  work needs. To split work, say so: "run the tests on build-node and the
+  docs check on review-node" starts both. One answer can start work on up to
+  four different nodes, and only when you asked for more than one. The reply
+  reports what happened on each node together.
   Where an existing work brief handles the start, it can create a linked private task that still needs your review.
   The line under the answer says **Started on build-node**, or why it could
   not start. Read that receipt to see what happened. If the reply is lost,

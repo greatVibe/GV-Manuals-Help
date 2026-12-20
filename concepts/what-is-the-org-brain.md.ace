@@ -1,3 +1,4 @@
+lastModified-a905: 2026-12-20 (task run a9053fc8, task_3b6d32057186b12d7aaf794fd3) — Starting work, When you ask: typed task edits, comments and ticks for the named task go through; new work can start on up to four nodes when the person asks for several (brain 2559aaa serving; MaxNodeStarts = 4).
 file: what-is-the-org-brain.md
 lastModified-people: 2026-12-12 (turn 2c217ea0, task_fa1cbf5735e584de961f67c061): Asking questions names people, nodes and tasks and covers a week of finished turns; asks are deep by default; Privacy states the organisation-wide rule that everyone can see who is working on what. Merge with the brain + gateway names release (brain aa3b6780, gateway 15fed58e).
 created: 2026-11-13

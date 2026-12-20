@@ -37,8 +37,12 @@ from what you wrote and may be wrong. If a description is unavailable, Brain
 Talk says so and still delivers the picture. An ordinary question with a picture
 still goes to the brain as before.
 
-Start a node request with `@` and choose the node. It follows the usual work
-and approval path. Choosing a node never sends the rest of your private
+You can talk to a node the same way. `@build-node what's left on the
+release?` or `@build-node can you see this?` (with a picture) goes to the node
+as a message in a conversation with that node, and the node's reply appears
+there, even when nothing is running on it. A line that asks for work
+(`@build-node, run the tests`) starts work instead, through the usual work and
+approval path. Choosing a node never sends the rest of your private
 conversation.
 
 No person-to-person message is sent when:
@@ -48,8 +52,8 @@ No person-to-person message is sent when:
 - the name matches more than one person (the brain asks which one; answer
   with the number, the full name, or "cancel");
 - the name is not in your organisation;
-- the name is a node. Work for a node goes through the usual request path
-  and its approval gates.
+- the name is a node. The line becomes a node conversation or a work request,
+  as described above, and work keeps its approval gates.
 
 If your message says "this" or quotes a reply, the included text appears as
 quoted context with the message. It never sends your whole conversation.
@@ -75,7 +79,11 @@ on the left. A node's own reply to a request also shows on the right with
 the node's name. Messages wait for you while you are away. Names of people and nodes in your prompts and in the brain's
 answers show the same way: picture or node icon, status dot and full name.
 
-- **Reply** on the card starts your line with `reply: `. Finish it and send.
+- **Reply** on a message shows **Replying to Jordan** with the start of the
+  message above the box. What you send next goes to that conversation as your
+  reply, whether you type it or say it. The brain sees the whole message you
+  replied to. Choose ✕ (**Stop replying**) or press Escape to cancel. If the
+  reply fails, your words and the reply stay so you can send again.
 - **Forward** on a message opens **Forward message**. Forwarding a brain
   answer opens **Forward Brain answer**. Both let you find and select people,
   then add a note in **Add a note (optional)**. Choose **Forward** to send, or
@@ -83,10 +91,12 @@ answers show the same way: picture or node icon, status dot and full name.
 
 - `reply: sounds good` answers the latest message to you. If several people
   are waiting for a reply, the brain asks which one.
-- To answer a specific message, use **Reply** on it and start your text with
-  `reply:`, or start the line with the person's name (`@Jordan thanks`).
-- Anything else you write, even under **Reply**, stays a private question to
-  the brain, so you can ask what a message means without sending that.
+- You can also start the line with the person's name (`@Jordan thanks`).
+- To ask the brain what a message means without replying, write your question
+  without **Reply** and without a name at the start. It stays a private
+  question to the brain.
+- When the brain offers suggested replies under an answer, tapping one answers
+  that answer, even if newer messages have arrived since.
 
 ## Forward a saved message or brain answer
 
@@ -139,6 +149,54 @@ stays quoted information. Its contents do not grant permission to change
 files, deploy or carry out instructions. Normal access and approval checks
 still apply.
 
+## Conversations
+
+Each set of people has one conversation, like a chat app. Messages between the
+same people always land in the same conversation box. A box shows its newest
+10 messages; **Show N earlier messages** adds more. **Chats** in the Brain Talk
+toolbar lists your conversations with the latest line, a picture or node logo,
+and a dot for unread messages. **New message** starts one.
+
+Tap a message for its actions: **Reply**, **Forward**, **Copy** and **React**.
+A reaction shows under the message with who reacted; each person has one
+reaction per message, and choosing it again removes it. The sender gets a
+notice when someone reacts.
+
+The conversation header lists the **Members**, people and nodes. From there
+you can add people or nodes, **Mute this conversation** (the moon icon: the
+conversation stays quiet and folds into a short summary of who wrote and the
+newest line; mute is yours alone), or **Leave this conversation**. The person who started a conversation can also
+**Delete this conversation for everyone**. Deleting removes every message in
+it for everyone and cannot be undone.
+
+In a conversation with several people, start a line with names to say who it
+is for: `@Sophia @David can you check the mockups?`. Everyone in the
+conversation still sees it. The brain can suggest a title for the
+conversation, and you can change it.
+
+You can add the brain itself as a member with **Add the brain to this
+conversation**. It then reads the conversation and
+replies when someone addresses it (`@brain`). Anyone in the conversation can
+add or remove it.
+
+### Share a working brief
+
+A conversation's **Working brief** keeps the brain's running notes on the work
+you are doing together. Use **Share the working brief** to let up to 20 people
+and 20 nodes read it. They can read it but not change it. Until you share it,
+only you can read it.
+
+## Let the brain reply for you
+
+The **Auto-reply** switch in a conversation's header lets the brain answer
+messages there in your name. It is off until you turn it on, and its replies
+are marked as sent by the brain. The brain waits about 30 seconds before
+replying, sends at most 6 auto-replies an hour per conversation, and stops
+after 4 AI-written replies in a row. It does not reply when you have already
+answered, and it leaves sensitive messages and anything that commits you to
+something for you to answer yourself. Turning the switch off stops replies that
+have not been sent yet.
+
 ## Check on a message
 
 Ask `has Sophia read my message?` or `has Sophia done it?`. The answer is
@@ -168,8 +226,8 @@ hours` or `clear my status`; a status always expires.
 - `@design the mockups are ready`
 - `list groups`, `who is in the design group?`
 
-Someone added to a group or a conversation later does not see earlier
-messages.
+Someone added to a conversation later can read its earlier messages there,
+and gets a notice saying who added them.
 
 ## Privacy
 

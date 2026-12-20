@@ -112,12 +112,14 @@ one mesh, node, repository or person for up to 30 days.
   steward gets a question asking if they still want it. Nothing lapses if
   they do not answer.
 - **When you ask.** The brain can prepare a change for you: create or run a
-  task, raise its priority, cancel or delete it, pause or delete a schedule,
-  roll a sprint over, pass a message to your running turn, or start new
-  work on a node. The change runs as you, with your permissions. Changes
-  you asked for in your own words go through for you, including runs of an
-  existing task and new work on another node ("find another node to do
-  it"), which needs no task. A permanent delete waits 5 seconds with
+  task, edit it, comment on it or tick a step, raise its priority, cancel or
+  delete it, pause or delete a schedule, roll a sprint over, pass a message
+  to your running turn, or start new work on a node, or on up to four nodes
+  when you ask for work on several. The change runs as you, with your
+  permissions. Changes you asked for in your own words go through for you,
+  including task edits for the task you named, runs of an existing task and
+  new work on another node ("find another node to do it"), which needs no
+  task. A permanent delete waits 5 seconds with
   **Stop** and runs only from your own signed-in session, never from an
   agent. See [Ask for work](../how-to/talk-to-your-org-brain.md#ask-for-work).
 - **While you're away.** "Keep working through the open tasks until 9am"
