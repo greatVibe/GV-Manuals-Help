@@ -81,8 +81,8 @@ answers show the same way: picture or node icon, status dot and full name.
 
 - **Reply** on a message shows **Replying to Jordan** with the start of the
   message above the box. What you send next goes to that conversation as your
-  reply, whether you type it or say it. The brain sees the whole message you
-  replied to. Choose ✕ (**Stop replying**) or press Escape to cancel. If the
+  reply, whether you type it or say it. The brain sees the message you replied
+  to in full; a very long one is cut and marked incomplete. Choose ✕ (**Stop replying**) or press Escape to cancel. If the
   reply fails, your words and the reply stay so you can send again.
 - **Forward** on a message opens **Forward message**. Forwarding a brain
   answer opens **Forward Brain answer**. Both let you find and select people,
@@ -153,7 +153,7 @@ still apply.
 
 Each set of people has one conversation, like a chat app. Messages between the
 same people always land in the same conversation box. A box shows its newest
-10 messages; **Show N earlier messages** adds more. **Chats** in the Brain Talk
+10 messages; **Show earlier messages** adds up to 20 more. **Chats** in the Brain Talk
 toolbar lists your conversations with the latest line, a picture or node logo,
 and a dot for unread messages. **New message** starts one.
 
@@ -190,11 +190,12 @@ only you can read it.
 
 The **Auto-reply** switch in a conversation's header lets the brain answer
 messages there in your name. It is off until you turn it on, and its replies
-are marked as sent by the brain. The brain waits about 30 seconds before
-replying, sends at most 6 auto-replies an hour per conversation, and stops
-after 4 AI-written replies in a row. It does not reply when you have already
-answered, and it leaves sensitive messages and anything that commits you to
-something for you to answer yourself. Turning the switch off stops replies that
+are marked as sent by the brain. It replies straight away, but not when you
+wrote in that conversation in the last 30 seconds or have already answered the
+message. It sends at most 6 auto-replies an hour in your name per
+conversation, and stops after 4 AI-written messages in a row. It leaves
+sensitive messages and anything that commits you to something for you to
+answer yourself. Turning the switch off stops replies that
 have not been sent yet.
 
 ## Check on a message
@@ -227,7 +228,8 @@ hours` or `clear my status`; a status always expires.
 - `list groups`, `who is in the design group?`
 
 Someone added to a conversation later can read its earlier messages there,
-and gets a notice saying who added them.
+and gets a notice saying who added them. Someone added to a named group later
+does not see messages sent to the group before they joined.
 
 ## Privacy
 

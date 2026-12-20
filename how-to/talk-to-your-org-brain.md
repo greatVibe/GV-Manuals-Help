@@ -124,8 +124,8 @@ question and photo go to the node as a conversation, and its reply appears in
 the conversation, even when the node has nothing running. A request that orders
 work ("@build-node, fix what this shows") starts work instead.
 
-A photo you sent earlier that has nothing to do with a later typed request no
-longer stops the brain from starting work for that request. Correct or remove a
+A photo you sent earlier that has nothing to do with a later typed request
+does not stop the brain from starting work for that request. Correct or remove a
 refused image before resending.
 
 ## Conversation memory and scopes
@@ -519,8 +519,16 @@ asked for one. Brain Talk shows the request first. Nothing is captured without
 your tap or your words, and a still never moves to another conversation.
 
 After you send a still, the strip says it was sent and then whether the brain
-confirmed receiving it. **Options** also shows whether the chosen brain model
-accepts images.
+confirmed receiving it. If the request failed before the brain answered, it
+says **Not delivered**. If the reply never arrived, it says the brain did not
+confirm the image, and the image is not sent again automatically. When the
+still went with a message to a node, the strip points you to the node's
+delivery line in the conversation. **Options** also shows the last image
+delivery and whether the chosen brain model accepts images.
+
+In Chrome and Edge, the screen picker can also offer Brain Talk's own tab.
+Screenshots of it still open in the preview, so you can hide conversation text
+before sending.
 
 ### Take your time
 
@@ -674,9 +682,10 @@ signed-in session. Its details fold away under the result.
   staging" or "Tick the first step of the import task" changes the task you
   named at once, with your permissions, and Brain Talk shows what changed. A
   how-to question ("how do I edit a task?") changes nothing. The edit waits
-  for your tap instead when the brain read other people's messages or your
-  earlier conversation to work out the change, or when the brain suggested
-  the edit itself rather than you asking for it.
+  for your tap instead when the brain read file text, a web page, a node's
+  credential, connector or server lists, other people's shared messages, or
+  earlier answers that used file, web or image text; when you attached a
+  picture; or when the brain suggested the edit itself.
 - **Tidy up.** "Cancel the two duplicate import tasks" or "Clear what you're
   waiting on for the login bug" applies only to the tasks and **Waiting on**
   items your words name. Each **Waiting on** row says what you asked for, and a
@@ -744,14 +753,16 @@ answers directly.
 - **Start new work on another node**: "Find another node to do it" or "Get
   build-node to fix the login bug" starts a new turn as you, like typing it into
   that node's console. It goes to a free node, or to the node you name.
-  If you don't name a node, the brain picks one that has the repository the
-  work needs. To split work, say so: "run the tests on build-node and the
+  If you don't name a node, the brain picks a free node, preferring one that
+  already has the repository the work needs; otherwise the work starts with a
+  step to clone it. To split work, say so: "run the tests on build-node and the
   docs check on review-node" starts both. One answer can start work on up to
   four different nodes, and only when you asked for more than one. The reply
   reports what happened on each node together.
   Where an existing work brief handles the start, it can create a linked private task that still needs your review.
-  The line under the answer says **Started on build-node**, or why it could
-  not start. Read that receipt to see what happened. If the reply is lost,
+  The line under the answer says the work was sent to build-node and is
+  queued there (**Sent to build-node. It's queued there**), that it started on
+  build-node, or why it could not start. Read that receipt to see what happened. If the reply is lost,
   it says it could not confirm the start: check the node before asking again.
 - **Want it tracked?** Ask for a task ("Create a task to fix the login bug
   and run it on build-node"). A task shows in the Agenda and records the result.
