@@ -98,49 +98,74 @@ answers show the same way: picture or node icon, status dot and full name.
 - When the brain offers suggested replies under an answer, tapping one answers
   that answer, even if newer messages have arrived since.
 
-## Voice notes and calls: staged pilot
+## Voice notes and calls: pilot
 
-**Voice notes and calls are staged and unavailable until the pilot is
-enabled for your organisation.** This section describes the intended pilot
-controls; it is not an announcement that calling is available. The existing
-[Talk and listen](talk-to-your-org-brain.md#talk-and-listen) controls turn speech
-into a typed question. They are separate from these audio notes and calls.
+Voice notes and calls require pilot enablement for your organisation.
+The controls below are available only where that pilot is enabled. For the
+current pilot price, see [Plans, pricing and trial](../reference/plans-and-pricing.md#brain-talk-calling-pilot).
+The existing [Talk and listen](talk-to-your-org-brain.md#talk-and-listen)
+controls turn speech into a typed question. They are separate from audio
+notes and calls.
 
 ### Voice notes
 
-Recording starts only when you choose **Record** and grant the browser
-microphone access. Choose **Stop recording** to keep a local preview. Nothing
-is uploaded until you explicitly choose **Send voice message**. Choose
-**Discard recording** to remove the local recording without sending it.
+Open the conversation's voice-message control. Recording starts only when
+you choose **Record** and grant the browser microphone access. A note can
+be up to two minutes and 4 MiB. Choose **Stop recording** to keep a local
+preview. Nothing is uploaded until you choose **Send voice message**.
+Choose **Discard recording** to remove the local recording without sending it.
+Closing the recorder, clearing the view or changing organisation discards
+an unsent recording. You cannot record a voice note while a call is active.
 
 A sent note is shared with its conversation audience and transcribed.
 AI processing and transcription are required for the pilot. Check the audience
 before sending; a transcript may be wrong and does not replace listening
-when the wording matters. A sent voice note has a separate **Delete** control
-when you are allowed to delete it; discarding an unsent recording is different
-from deleting a sent note.
+when the wording matters. Use **Refresh** to check the saved notes. A sent
+voice note has a separate **Delete** control when you are allowed to delete
+it; discarding an unsent recording is different from deleting a sent note.
 
-### Calls with transcription
+### Join and control a call
 
-Capture starts only after you choose **Join audio** or **Join video**, with
-the browser permissions needed for the media you use. Opening a conversation or receiving a message
-does not start the microphone or camera. The pilot has no incoming ringing.
+The initial pilot supports one active call with up to four people from the
+same organisation. Transcription is in English. It is an early testing
+service; uninterrupted calls and lossless transcription are not guaranteed.
+
+Open **Call** in a conversation. Opening the call view does not start capture.
+Choose **Join audio** or **Join video** and grant the browser permissions
+needed for the media you use. Receiving a message does not start the
+microphone or camera, and the pilot has no incoming ringing.
 
 AI processing and transcription are part of every pilot call. A quiet,
-persistent status shows that transcription is active; there is no spoken
-join announcement. If you do not want transcription, do not join the call.
+persistent status shows the transcription state; there is no spoken join
+announcement. If you do not want transcription, do not join the call.
+An unavailable transcription service is shown as unavailable, not a ready call.
 
-The transcript is shared according to call membership and the audience for
-each piece of speech. Joining later does not give automatic access to earlier
-speech. Asking the brain about a call uses only the transcript shared with
-the people currently in that call. It cannot use a participant's private
-Brain Talk history or dispatch tasks or node work.
+Use **Mute**, **Camera off** and **Leave** to control your participation.
+If your browser blocks playback, choose **Enable audio**. Only one call can
+be active in a Brain Talk view. Moving or minimizing a window does not leave
+the call; a compact bar keeps the call controls reachable. **Leave** stops
+your microphone and camera. Closing Brain Talk, changing organisation or
+leaving the page also stops local capture. Permission refusals and a lost
+call connection are shown in the call view.
 
-Leaving stops your participation. Call transcripts are retained indefinitely,
-with no automatic expiry. This pilot has no control for deleting a call
-transcript. Leaving, ending the call or closing the view does not erase it.
-Voice-note deletion is separate and does not delete a call transcript.
-Live multi-person, device and privacy checks remain part of pilot enablement.
+### Ask about the call and understand retention
+
+Type in **Ask AI about this call** for a written answer about the shared call.
+The pilot does not speak AI answers into the call. Transcript access depends
+on current membership and the audience for each piece of speech. Joining
+later does not give automatic access to earlier speech.
+
+A call question uses only the transcript shared with the people currently
+in that call. It cannot use a participant's private Brain Talk history or
+dispatch tasks or node work. Ask for work separately in your normal Brain
+Talk conversation. Transcription can be wrong; check important wording
+with the people who spoke.
+
+Raw call audio and video are not saved. Call transcripts are retained
+indefinitely, with no automatic expiry. This pilot has no control for
+deleting a call transcript. Leaving, ending the call or closing the view
+does not erase it. Voice-note deletion is separate and does not delete a
+call transcript.
 
 ## Forward a saved message or brain answer
 

@@ -1,3 +1,4 @@
+lastModified-calling-pilot: 2026-12-22 (e34151d7) — Owner explicitly sets the calling pilot customer price to $0.00 for organisation testing. This dated decision is an additional approved pricing source, separate from unchanged seat, node and provider terms. Future paid or included treatment is undecided. Public copy excludes operator costs and does not promise permanent free access or current enablement for every org.
 file: plans-and-pricing.md
 consumers: [users asking about cost, Mochi agents answering plan/price/trial/billing questions, documentation maintainers]
 produces: [public plan, price, trial, billing, node and Mochi limit facts; agent answer rules; a ready Agent IQ Web block]

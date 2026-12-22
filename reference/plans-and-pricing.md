@@ -34,6 +34,20 @@ substantial work all the way to production. Each seat includes:
 Seats are billed monthly. Add or remove seats in your account as your team
 changes.
 
+## Brain Talk Calling Pilot
+
+As of 22 December 2026, the customer price for the Brain Talk calling pilot
+is **$0.00** for participating organisations. The pilot is for organisation
+testing and requires enablement; this price does not make calling available
+in every organisation.
+
+Future pricing is undecided. Calling may later have a separate charge or
+remain included. The pilot price is not a promise of permanent free access
+and does not change the seat, hosted-node or other provider prices on this page.
+
+See [Voice notes and calls](../how-to/message-people-in-brain-talk.md#voice-notes-and-calls-pilot)
+for the controls, required transcription and transcript retention.
+
 ## The 14-Day Trial
 
 > "14-day trial. Card required before activation. No charge today. Payment

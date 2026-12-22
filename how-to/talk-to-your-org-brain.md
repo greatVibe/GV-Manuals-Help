@@ -32,6 +32,47 @@ Brain Talk opens for your default organisation, and it needs one: set it in
 **Account admin** if the button says so. Tap the button again to go back to
 the console.
 
+## Keep work in topics
+
+Where topic windows are enabled, related questions and answers appear together.
+Choose **Reply here** on a topic to direct the next message there. **New topic**
+clears that selection; the brain places the next message when you send it.
+Neither control sends a message by itself.
+
+Open **Topic actions** beside the title for **Collapse**, **Rename**, **Merge**
+and **Close topic** or **Reopen**, where you have permission. Closing a topic
+changes its state; it does not delete its retained items. **Merge** asks you
+to select an eligible destination, then **Merge topics** moves the retained
+items and links together.
+
+Use an item's **Move to…** to choose a topic or **New thread**, then **Move and
+pin**. **Unpin** removes your pin. **Moved by you** or **Moved by the brain**
+shows the move's explanation; **Undo move** is offered when the former topic
+is still available. **Show earlier** reveals more retained items.
+
+Where sharing is enabled, **Members** lets a topic manager add people or nodes.
+**Preview retained items** helps you inspect what is being shared. Added people
+can read the whole retained topic, including earlier items. Removing a member
+stops future access; it cannot recall what they already read. A member can
+choose **Leave**, then **Leave topic**. Topic membership and call transcript
+audiences have different rules; see [calling](message-people-in-brain-talk.md#voice-notes-and-calls-pilot).
+
+Suggested replies stay beneath the answer that offered them. After sending,
+the actual sent question stays with that source answer. A clicked suggestion
+may show **Selected option** and the unused choices collapse under **Other
+options**. **Show result** opens the resulting answer, including an older or
+collapsed topic. These saved receipts do not send another question.
+
+### Link a conversation to the message box
+
+Choose **Link to prompt** on a topic or people/node conversation, or drag that
+control to the message box. In window mode, dropping a window's title onto
+the box also links it. The coloured **Next message** strip names the destination;
+check it before sending. **Unlink** clears the link and keeps your draft.
+
+Linking or moving a window never sends the draft. Select **Send** when it is
+ready. A system or utility window cannot be a message destination.
+
 ## Arrange the windows
 
 On a wide screen, Brain Talk can show conversations, brain answers and
@@ -63,6 +104,12 @@ is no separate Resize button. On a focused title, arrow keys move the window
 and **Alt+arrow** resizes it. Hold **Shift** for larger steps. Minimize keeps
 the window available, maximize gives it more space, and restore returns it
 to its previous size.
+
+Window controls use icons with accessible names. Titles stay compact and
+keep the conversation identity visible. Topic windows keep **Reply here** beside
+the title; open the actions menu for the other topic controls. **About this
+topic** is collapsed until you open it. Charcoal surfaces, thin borders and
+restrained shadows keep the conversation text prominent.
 
 Window positions and sizes stay on this browser for your organisation and
 viewer. Those saved layout settings contain geometry, not message text.
@@ -103,6 +150,13 @@ word or paste several lines before submitting.
   unavailable while ordinary questions are pending.
 - **Stop waiting** stops this view waiting. The brain may still finish.
   It does not automatically resend the question.
+
+While a question, conversation message or explicit forward is pending,
+**Send** shows the brain's picture with an activity mark. It reflects the
+actual request, not a progress percentage. The working mark stays still
+when your device requests reduced motion, and the control exposes its busy
+state to assistive technology. When the request ends, the normal Send icon
+returns.
 
 Daily question allowances are unlimited by default. An organisation can still
 set an explicit daily limit for the organisation or each person. Model
