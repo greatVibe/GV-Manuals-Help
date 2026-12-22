@@ -79,6 +79,18 @@ On a wide screen, Brain Talk can show conversations, brain answers and
 utilities as movable windows. Smaller views keep the column layout. Use the
 layout control to choose the canvas when your view has enough room.
 
+The desktop message box sits in a centered footprint, with the canvas extending
+alongside it. **Earlier history** in the canvas toolbar opens older replies;
+there is no full-width history strip under the windows. Compact views retain
+their column layout and existing history controls.
+
+Open **Canvas options**, then **Background**, to choose a desktop theme:
+**Moonlit Metal** (the default), **Midnight Ink** (black), **Cloud Nine**
+(white), **Pebble Beach**, **Northern Lights**, **Lavender Haze**, **Peach Fizz**,
+**Ocean Drift**, **Mint Chip** or **Rose Quartz**. The choice stays in this
+browser for your organisation and viewer. It changes the canvas background;
+conversation windows keep their dark surfaces.
+
 **Arrange once** fits the windows to their measured content and available
 space. It gives priority to the linked conversation, Attention, answers you
 are waiting for, Waiting, and recent activity. Brain and people conversations
@@ -114,12 +126,21 @@ restrained shadows keep the conversation text prominent.
 Window positions and sizes stay on this browser for your organisation and
 viewer. Those saved layout settings contain geometry, not message text.
 
+When a new reply arrives in desktop window mode, its conversation window
+comes to the front, restores if minimized and scrolls to the newest content.
+A brief highlight marks it. Your draft, caret and manual window positions
+and sizes remain intact; revealing the reply does not move typing focus.
+
 ### Ask AI for a layout
 
 **Ask AI** makes one explicit request for an arrangement suggestion. It sends
 temporary window labels, kinds, priorities, measurements and positions.
 It does not send window titles, messages, drafts, recipients, task identifiers
-or conversation history.
+or conversation history. This uses a dedicated arrangement request, not a
+normal conversation question. It uses the organisation's configured model
+route and current organisation/person request budget. If that budget is
+spent or the service is unavailable, the current layout stays in place;
+you can still use **Arrange once**.
 
 A busy indicator shows when the request is waiting. The result appears as a
 dashed preview. Choose **Apply layout** to use it or **Cancel** to keep the
@@ -172,8 +193,10 @@ update** does not mean the answer failed or that a new stage was observed.
 A timed-out question may have reached the brain; sending it again creates
 a new question.
 
-Scroll to read earlier replies. New replies preserve your reading position.
-Select **Jump to latest** to return to the newest reply.
+In column view, scroll to read earlier replies. New replies preserve your
+reading position; select **Jump to latest** to return to the newest reply.
+Desktop window mode reveals the conversation containing a new reply as
+described under [Arrange the windows](#arrange-the-windows).
 
 ## Attach an image
 
@@ -580,13 +603,18 @@ Open **Options** and tick **Talk and listen** under **Voice**. Set it up while
 parked: it is not for use while driving. Starting microphone capture still
 needs your tap or click.
 
-- **Speak** in the message box listens for one question.
+- **Speak** in the message box listens for one question and reads its new
+  reply aloud.
 - **Hands-free**: double tap (or double click) an empty part of the
   conversation. Brain Talk listens, reads the reply and listens again. Say
   "stop", press **Escape** or double tap again to end it.
 - Your browser turns speech into text. In most browsers its speech service
   hears the audio. greatVibe receives the recognized text for correction
   before the corrected question is sent to the brain.
+
+New replies use the speech queue in either Speak or Hands-free mode and are
+read once. Loading earlier history or reopening old messages does not replay
+them aloud.
 
 ### Take a photo or screenshot
 
@@ -1029,8 +1057,9 @@ result can replace the warning in the same message.
 
 When the search is known to have ended without a result, **Ask again** sends
 the question again. Check the outcome before using it. Reopening the same
-conversation can recover a saved result. In hands-free, the answer is read
-aloud once; the timer is never spoken.
+conversation can recover a saved result. With Speak or Hands-free active,
+a newly delivered result is read aloud once; restored history is not replayed
+and the timer is never spoken.
 
 ## Short delayed checks
 
