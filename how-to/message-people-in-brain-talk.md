@@ -109,13 +109,16 @@ into a typed question. They are separate from these audio notes and calls.
 ### Voice notes
 
 Recording starts only when you choose **Record** and grant the browser
-microphone access. Record and preview stay local. Nothing is uploaded until
-you explicitly choose **Send**. Cancel discards the local recording.
+microphone access. Choose **Stop recording** to keep a local preview. Nothing
+is uploaded until you explicitly choose **Send voice message**. Choose
+**Discard recording** to remove the local recording without sending it.
 
 A sent note is shared with its conversation audience and transcribed.
 AI processing and transcription are required for the pilot. Check the audience
 before sending; a transcript may be wrong and does not replace listening
-when the wording matters.
+when the wording matters. A sent voice note has a separate **Delete** control
+when you are allowed to delete it; discarding an unsent recording is different
+from deleting a sent note.
 
 ### Calls with transcription
 
@@ -133,10 +136,11 @@ speech. Asking the brain about a call uses only the transcript shared with
 the people currently in that call. It cannot use a participant's private
 Brain Talk history or dispatch tasks or node work.
 
-Leaving stops your participation. Ending a call and erasing its retained
-record are different actions: leaving or closing the view does not erase
-the shared transcript. Live multi-person, device and privacy checks remain
-part of pilot enablement.
+Leaving stops your participation. Call transcripts are retained indefinitely,
+with no automatic expiry. This pilot has no control for deleting a call
+transcript. Leaving, ending the call or closing the view does not erase it.
+Voice-note deletion is separate and does not delete a call transcript.
+Live multi-person, device and privacy checks remain part of pilot enablement.
 
 ## Forward a saved message or brain answer
 
