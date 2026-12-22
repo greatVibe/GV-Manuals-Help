@@ -32,6 +32,63 @@ Brain Talk opens for your default organisation, and it needs one: set it in
 **Account admin** if the button says so. Tap the button again to go back to
 the console.
 
+## Arrange the windows
+
+On a wide screen, Brain Talk can show conversations, brain answers and
+utilities as movable windows. Smaller views keep the column layout. Use the
+layout control to choose the canvas when your view has enough room.
+
+**Arrange once** fits the windows to their measured content and available
+space. It gives priority to the linked conversation, Attention, answers you
+are waiting for, Waiting, and recent activity. Brain and people conversations
+have separate groups when both are present. This runs locally; it does not
+ask an AI model.
+
+**Auto-layout** keeps that local arrangement up to date as content or the view
+size changes. The control shows **Auto-layout on**, **Auto-layout off** or
+**Auto-layout paused**. Reading, selecting text or interacting with content
+pauses automatic movement. Choose **Arrange once** to resume, or switch
+Auto-layout off and on. Moving or resizing a window yourself turns it off,
+so your adjustment stays in place.
+
+**Attention** and **Waiting** bring the matching utility window into view and
+to the front. A count appears when available. Loading, nothing to show, and
+unavailable information have separate messages. Opening either utility does
+not dispatch saved work.
+
+### Move, resize and focus
+
+Drag a window's title to move it. Grab any edge or corner to resize it; there
+is no separate Resize button. On a focused title, arrow keys move the window
+and **Alt+arrow** resizes it. Hold **Shift** for larger steps. Minimize keeps
+the window available, maximize gives it more space, and restore returns it
+to its previous size.
+
+Window positions and sizes stay on this browser for your organisation and
+viewer. Those saved layout settings contain geometry, not message text.
+
+### Ask AI for a layout
+
+**Ask AI** makes one explicit request for an arrangement suggestion. It sends
+temporary window labels, kinds, priorities, measurements and positions.
+It does not send window titles, messages, drafts, recipients, task identifiers
+or conversation history.
+
+A busy indicator shows when the request is waiting. The result appears as a
+dashed preview. Choose **Apply layout** to use it or **Cancel** to keep the
+current positions. Applying the suggestion turns Auto-layout off. You can
+return to local arrangement with Arrange once or by turning Auto-layout on.
+
+A suggestion is not applied automatically. An invalid, overlapping or stale
+result leaves the current layout in place. Changing the view, windows or
+their positions while a suggestion is pending invalidates it. A cancelled,
+failed or timed-out request also keeps the existing layout until you choose
+Arrange once or turn Auto-layout off and on. The model request can take up to one minute.
+
+AI suggestions can vary in quality. The preview lets you inspect the proposed
+layout before applying it. Neither arranging locally nor asking for a layout
+starts tasks or sends work to a node.
+
 ## Write a question
 
 Your draft stays in the message box until you send it. Select text, replace a

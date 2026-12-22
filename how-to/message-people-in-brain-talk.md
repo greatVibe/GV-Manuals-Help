@@ -98,6 +98,46 @@ answers show the same way: picture or node icon, status dot and full name.
 - When the brain offers suggested replies under an answer, tapping one answers
   that answer, even if newer messages have arrived since.
 
+## Voice notes and calls: staged pilot
+
+**Voice notes and calls are staged and unavailable until the pilot is
+enabled for your organisation.** This section describes the intended pilot
+controls; it is not an announcement that calling is available. The existing
+[Talk and listen](talk-to-your-org-brain.md#talk-and-listen) controls turn speech
+into a typed question. They are separate from these audio notes and calls.
+
+### Voice notes
+
+Recording starts only when you choose **Record** and grant the browser
+microphone access. Record and preview stay local. Nothing is uploaded until
+you explicitly choose **Send**. Cancel discards the local recording.
+
+A sent note is shared with its conversation audience and transcribed.
+AI processing and transcription are required for the pilot. Check the audience
+before sending; a transcript may be wrong and does not replace listening
+when the wording matters.
+
+### Calls with transcription
+
+Capture starts only after you choose **Join audio** or **Join video**, with
+the browser permissions needed for the media you use. Opening a conversation or receiving a message
+does not start the microphone or camera. The pilot has no incoming ringing.
+
+AI processing and transcription are part of every pilot call. A quiet,
+persistent status shows that transcription is active; there is no spoken
+join announcement. If you do not want transcription, do not join the call.
+
+The transcript is shared according to call membership and the audience for
+each piece of speech. Joining later does not give automatic access to earlier
+speech. Asking the brain about a call uses only the transcript shared with
+the people currently in that call. It cannot use a participant's private
+Brain Talk history or dispatch tasks or node work.
+
+Leaving stops your participation. Ending a call and erasing its retained
+record are different actions: leaving or closing the view does not erase
+the shared transcript. Live multi-person, device and privacy checks remain
+part of pilot enablement.
+
 ## Forward a saved message or brain answer
 
 Forward keeps the saved source intact. A brain answer carries its full retained
