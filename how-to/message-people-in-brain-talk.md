@@ -148,6 +148,19 @@ your microphone and camera. Closing Brain Talk, changing organisation or
 leaving the page also stops local capture. Permission refusals and a lost
 call connection are shown in the call view.
 
+On the desktop canvas a video call opens large in the middle with the rest of
+the desktop blurred. Click outside the call to clear the blur: the call moves
+to the side, and you can drag it anywhere or bring it back to the middle. The
+picture keeps its shape, so the window takes the video's proportions and is
+never stretched. The controls, names and the transcribing mark sit inside the
+video and appear when you move the mouse over it or touch it. With more
+people, pictures sit in one row while they stay readable, then form tiles.
+The transcript and **Ask AI** are hidden until you choose **Show transcript and
+Ask AI**; they open in a linked window, or a sheet on a phone. On a phone or
+narrow screen the call fills the screen, with your own view as a small corner
+tile. If the person you call is offline, Brain Talk says so and offers a voice
+or video message instead.
+
 ### Ask about the call and understand retention
 
 Type in **Ask AI about this call** for a written answer about the shared call.

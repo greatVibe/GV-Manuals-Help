@@ -84,6 +84,16 @@ alongside it. **Earlier history** in the canvas toolbar opens older replies;
 there is no full-width history strip under the windows. Compact views retain
 their column layout and existing history controls.
 
+The desktop is exactly the size of your view. It never scrolls or grows, so
+every window stays on screen, above the message box. When you resize the
+browser window or go full screen, the windows fit the new size and go back
+to their own places when there is room again. On a short screen, windows
+that have to overlap are staggered so each title bar stays reachable.
+
+Windows stay open until you close them. When the brain files an answer in
+another topic or merges two topics, the window you have open keeps showing
+the answer.
+
 Open **Canvas options**, then **Background**, to choose a desktop theme:
 **Moonlit Metal** (the default), **Midnight Ink** (black), **Cloud Nine**
 (white), **Pebble Beach**, **Northern Lights**, **Lavender Haze**, **Peach Fizz**,
@@ -131,6 +141,22 @@ comes to the front, restores if minimized and scrolls to the newest content.
 A brief highlight marks it. Your draft, caret and manual window positions
 and sizes remain intact; revealing the reply does not move typing focus.
 
+### Desktop shortcuts and task windows
+
+Shortcuts for **Files Explorer**, **Tasks**, **Agenda**, **Chats** and
+**History** start in a column at the top right of the desktop. Drag a
+shortcut anywhere, with a mouse or by touch, or focus it and press
+**Alt+arrow** to move it one step. Right-click a shortcut for **Open**,
+**Rename**, **Move to default place** and **Remove shortcut**. Right-click the
+desktop for **Add link shortcut** and, after you removed one, **Restore
+standard shortcuts**. A link shortcut to a website shows that site's own
+icon when the site offers one.
+
+Opening a task from **Needs your attention**, a card's **Open task** button or
+a task link opens that task in its own window, so several tasks can sit side
+by side. Up to six task windows can be open at once. The **Tasks** window keeps
+its own list.
+
 ### Ask AI for a layout
 
 **Ask AI** makes one explicit request for an arrangement suggestion. It sends
@@ -169,8 +195,11 @@ word or paste several lines before submitting.
 - Up to two questions can wait for answers. Each answer stays beside its
   own question, even when the second finishes first. Network commands are
   unavailable while ordinary questions are pending.
-- **Stop waiting** stops this view waiting. The brain may still finish.
-  It does not automatically resend the question.
+- While a question is waiting and the message box is empty, **Send**
+  becomes **Stop waiting**. Press it, or Enter, to stop this view waiting.
+  The brain may still finish. It does not automatically resend the
+  question. With words in the message box, the button sends them as your
+  next question.
 
 While a question, conversation message or explicit forward is pending,
 **Send** shows the brain's picture with an activity mark. It reflects the
@@ -520,6 +549,13 @@ Open a node to walk its folders. Double click a folder to open it, and a
 file to see it in its own window. You can have up to four Files windows
 open at once, so two folders or two nodes sit side by side.
 
+At the top, **All nodes** shows a card for each node: whether it is online and
+when it was last seen, a one-line purpose, its three most recently changed
+repositories with their branch, and load, memory and disk when the node
+reports them. It also says who is on the node when that is reported. A
+purpose sentence written by the brain is marked as the brain's and is asked
+once per node; the cards still work when the brain is busy.
+
 To copy a file or a folder:
 
 - **Drag and drop.** Drag it from one Files window onto a folder in another,
@@ -559,9 +595,19 @@ Limits to know:
   same moment. Large files are written in parts, and a file created there
   under the same name during the copy could receive those parts.
 
-You can still ask the brain instead. On the drop sheet choose **Ask the
-brain to copy** or **Ask the brain to move**. The brain shows what it will
-write and waits for you. Today it can do that for text files only.
+You can also ask the brain. On the drop sheet choose **Ask the brain to
+copy** or **Ask the brain to move**, or ask in your own words.
+
+- **Copy.** The brain copies files and folders of any type between nodes you
+  can work on, with the same rules as above: nothing is replaced, links and
+  protected files such as keys and credential stores are skipped, and it
+  reports what it copied.
+- **Move.** A move is always shown to you first. The brain drafts it, the
+  card shows what will move and where, and nothing moves until you choose
+  **Confirm: move**. The original is removed only after everything was
+  copied and checked. Anything that changed in the meantime stays where it
+  was, and the card says so. Moving needs both nodes on gvmesh 0.6.482 or
+  later.
 
 ### Code, pictures, stories and diagrams
 
