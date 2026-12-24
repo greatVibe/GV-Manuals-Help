@@ -513,6 +513,56 @@ These work on the card on screen without asking the brain. In a workbook,
 - A file with a known secret marker in its text is refused. Pictures inside
   a page are not checked for secrets, so they show as they are.
 
+### Browse and copy files between nodes
+
+Open **Files** from the dock. It lists your organisations, meshes and nodes.
+Open a node to walk its folders. Double click a folder to open it, and a
+file to see it in its own window. You can have up to four Files windows
+open at once, so two folders or two nodes sit side by side.
+
+To copy a file or a folder:
+
+- **Drag and drop.** Drag it from one Files window onto a folder in another,
+  or onto the open folder. A small sheet shows where it comes from and where
+  it goes. Choose **Copy here**.
+- **Right click.** Right-click the file or folder and choose **Copy**. Then
+  right-click a folder and choose **Paste into folder**, or right-click an
+  empty space and choose **Paste here**.
+
+This works on one node and from node to node. The copy runs as you: you need
+to be able to read the place you copy from and to work on the node you copy
+to. The brain is not involved, so it works when the brain is busy or
+unavailable. The node you copy to needs a recent greatVibe node update; if
+it is too old, the copy is refused and nothing is written.
+
+What to expect:
+
+- It does not replace anything that is already there. If the name is taken,
+  the copy gets a number, such as `report (1).pdf`.
+- Nothing is deleted or moved. The original stays where it is.
+- A folder is copied with everything in it. Links and special files inside
+  it are skipped, and the end message says how many.
+- The status line shows progress, for example "Copying 12 of 340". Press
+  **Stop** to end it. What was already copied stays.
+- One copy takes at most 5,000 items, 1 GiB and 30 minutes. Bigger than
+  that, the copy is refused before anything is written.
+- Every Files window that shows the destination folder reloads when the
+  copy ends.
+
+Limits to know:
+
+- File permissions are not copied. A script may need its run permission set
+  again on the new node.
+- A file that changes while it is being copied is reported as failed. Copy
+  it again when it is quiet.
+- Avoid copying into a folder that another program is writing to at the
+  same moment. Large files are written in parts, and a file created there
+  under the same name during the copy could receive those parts.
+
+You can still ask the brain instead. On the drop sheet choose **Ask the
+brain to copy** or **Ask the brain to move**. The brain shows what it will
+write and waits for you. Today it can do that for text files only.
+
 ### Code, pictures, stories and diagrams
 
 Brain Talk also shows these under an answer:

@@ -18,7 +18,7 @@ and users. Private employee engineering repositories are not user help sources.
 | How do I develop software with greatVibe? | `manuals/development/overview.md`, then one chapter |
 | Find previous work across nodes, meshes or organisations? | `how-to/use-global-search.md` |
 | What is the org brain? Who is working on what? Can the brain start work? | `concepts/what-is-the-org-brain.md` |
-| Choose an organisation in Brain Talk? Ask a node, start work on several nodes, send photos with a work request, take a photo or screenshot by voice, edit a task in your own words, inspect sources, read earlier answers, have the brain read Excel, Word, PowerPoint or PDF files, or preview them inline? | `how-to/talk-to-your-org-brain.md` |
+| Choose an organisation in Brain Talk? Ask a node, start work on several nodes, send photos with a work request, take a photo or screenshot by voice, edit a task in your own words, inspect sources, read earlier answers, have the brain read Excel, Word, PowerPoint or PDF files, preview them inline, or copy files and folders between nodes? | `how-to/talk-to-your-org-brain.md` |
 | Send a message to someone through Brain Talk? Reply, check if they read it, see who is online, message a group, manage a conversation's members, mute or delete it, react, share a working brief, let the brain auto-reply? | `how-to/message-people-in-brain-talk.md` |
 | Keep questions in topics, choose where the next message goes, link a window to the prompt, share or merge a topic, or follow a selected reply to its result? | `how-to/talk-to-your-org-brain.md#keep-work-in-topics` |
 | Arrange desktop Brain Talk windows, pause Auto-layout, resize or ask AI for a layout? | `how-to/talk-to-your-org-brain.md#arrange-the-windows` |
