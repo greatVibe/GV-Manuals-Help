@@ -1,0 +1,31 @@
+file: use-remote-surveillance.md
+consumers: [GreatVibe users, Mochi agents, support writers]
+produces: [how to enable, use and limit Remote Surveillance of your own devices in Brain Talk]
+lastModified: 2026-12-27 (turn fdc1e2f9) — Created for the release that adds one-passkey Save, Photo (camera only), the Locked pill with remote Unlock, and Reload page.
+---
+# Purpose
+Shows a signed-in person how to turn Remote Surveillance on for a device, watch it
+from another of their own devices (video, audio, photo, lock/unlock, reload), read
+Viewing history, and what the limits are.
+
+# Key Sections
+- Who can use it: only the account owner. No admin, gvadmin, support, staff, org or
+  view-as access; nothing recorded; media is relayed and not end-to-end encrypted in
+  this release (stated plainly, no roadmap promise).
+- Turn it on (Options, switches, one Save with passkey, Test camera, Stealth).
+- Watch a device (actions, Watch options, 30-minute watch limit).
+- Lock and unlock (Locked pill, remote Unlock, unlock at the device).
+- Reload a device's Brain Talk (no passkey, 5 s Not now).
+- Photo failure reasons table; Viewing history; Limits.
+
+# Sources checked (2026-12-27)
+Konui src/brain-surveillance.ts at ecae34d96 (labels, timings, reasons, banners) and
+gv-node-gateway internal/selfwatch at 5885d3ea (30-minute watch, 8 devices, photo
+held 2 minutes, history in memory). Rewrite-only: no internal names, paths or hosts.
+
+# Gotchas
+- Keep "not end-to-end encrypted in this release" until the encrypted media path
+  ships; do not soften it.
+- Enrolments and history are lost when the service restarts; the Limits section says
+  a device may need Save with passkey again after an update.
+- Publish only after the matching browser release is serving.
