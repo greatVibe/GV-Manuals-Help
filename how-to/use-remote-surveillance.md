@@ -100,6 +100,8 @@ version of greatVibe, for example after an update.
 - The device shows "Reloading to get the latest version in 5 seconds" with a
   **Not now** button. Anyone at that device can put the reload off.
 - The device reloads within about 15 seconds of your press.
+- A device is asked to reload at most once every 30 seconds. Pressing again
+  sooner sends nothing new, and the row says so.
 
 ## When A Photo Does Not Arrive
 
