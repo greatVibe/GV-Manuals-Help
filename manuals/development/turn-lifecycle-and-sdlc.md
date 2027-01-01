@@ -37,7 +37,7 @@ next-step choices with one primary choice. See `../../concepts/what-is-a-gvturn.
 | Status | Meaning | Your action |
 | --- | --- | --- |
 | `completed` | Read-only or informational work, finished | Nothing required |
-| `audit_required` | The turn changed 3 or more files, or touched security or an API contract | Run the audit (see below) |
+| `audit_required` | Code changed and its review has not passed yet, or a confirmed finding is still open | Run the audit (see below) |
 | `pending` | The agent needs a human decision | Choose an option |
 | `in_progress` | Work continues next turn | Continue |
 
@@ -90,6 +90,23 @@ An `audit_required` card replaces its normal choices with **Audit Now** and
 Use audits for anything that ships to production. Tests passing in one runtime
 do not prove behaviour in another; an audit is where a reviewer asks that
 question.
+
+### How Much Review A Change Gets
+
+Review is sized to risk. A low-risk change needs a test that fails on the old
+code and the agent's own check of the diff. A behaviour change gets one review.
+Complex work (several components or repositories, new protocols, or
+non-trivial sign-in, permission, secret, billing or data-deletion logic) gets
+two.
+
+An independent review, by another node and preferably another AI provider, is
+the goal. It is not a rule that stops work. When no independent reviewer can
+run (no quota left, only one AI provider on your subscription, no other node,
+or the review fails to start or finish), the agent or the org brain reviews the
+work itself, says on the card that the review was not independent, and carries
+on. A passing self review is enough to finish and release the work. Decisions
+that need a person, such as approving a security-sensitive change, still wait
+for that person.
 
 ## Steering A Running Turn
 

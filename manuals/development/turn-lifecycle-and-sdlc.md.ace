@@ -1,3 +1,4 @@
+2027-01-01 turn 91dcdfd9: independent review is a quality goal, not a gate; a passing self review, labelled not independent, is enough when no independent reviewer can run.
 file: turn-lifecycle-and-sdlc.md
 consumers: [developers, agents explaining status or audit flow]
 produces: [public developer manual chapter]
