@@ -15,4 +15,5 @@ SDLC phases mapped to the turn loop: terminal gvturn, statuses, types, commit-pe
 - Public-safe: placeholders only (my-service, node_example); no unreleased features.
 
 # Change History
+- 2027-01-01 (turn d7b): removed the tool-call audit raise (the platform does not do it), audits sized to risk, step audit rule; the review-by-risk section stays.
 - 2026-10-12: Created.

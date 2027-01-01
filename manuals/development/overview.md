@@ -26,9 +26,9 @@ test, ship and run software with it.
 3. It **updates the ACE** design note, then the code.
 4. It **runs the tests** for what it changed, on the node that has the repo.
 5. It **commits** code and ACE together with a `Turn:` message.
-6. It ends with a **gvturn** card. Changes to 3 or more files are marked
-   `audit_required`.
-7. You **audit**, then **push**, then watch **CI/CD**.
+6. It ends with a **gvturn** card. A card is marked `audit_required` when the
+   review its risk needs has not passed yet. File count does not decide it.
+7. You **audit** when the card asks, then **push**, then watch **CI/CD**.
 
 ## Quick Reference
 

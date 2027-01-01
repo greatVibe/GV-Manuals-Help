@@ -63,7 +63,7 @@ greatVibe does not impose a branching model. These patterns fit the turn loop:
 
 | Pattern | How |
 | --- | --- |
-| Trunk with short branches | `feature/<topic>`, `fix/<topic>` per change; merge when the audit is clean |
+| Trunk with short branches | `feature/<topic>`, `fix/<topic>` per change; merge when any audit the card asks for is clean |
 | Release branch | Keep a long-lived release branch; use `git_merge_to_branch` from your work branch |
 | Parallel agents | One Git worktree per concurrent task so agents never share a working tree |
 

@@ -1,3 +1,4 @@
+lastModified-review-rule: 2027-01-01 (turn d7b) — talk-to-your-org-brain.md states the review rule for brain-run work.
 lastModified-surveillance: 2026-12-27 (turn fdc1e2f9) — Adds use-remote-surveillance.md: same-user-only Remote Surveillance (enable with one passkey, Video/Audio/Photo, Lock/Unlock, Reload page, history, limits).
 lastModified-brain-talk-sync-a905: 2026-12-20 (task run a9053fc8, task_3b6d32057186b12d7aaf794fd3) — talk-to-your-org-brain.md and message-people-in-brain-talk.md synced to the Konui and brain revisions serving on 20 Dec (see each ACE). Stale claims corrected: photos could not go to a new turn; Reply stayed a private question; people added later could not read earlier messages. Only serving behaviour is described; topic threads (proposed) are not.
 2026-10-13 Architecture: use-architecture-in-agent-iq.md explains green declared focus, red stated concerns, diagram modes and accessible component details.

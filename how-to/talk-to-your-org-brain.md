@@ -1049,7 +1049,10 @@ About every 10 minutes it plans the next steps and starts or steers work on
 your nodes, within your [org policy](../concepts/what-is-the-org-brain.md).
 Authorised routine reversible work can proceed inside that policy,
 including edits, merges, publishing and deployments where permitted.
-Tests, required reviews and result receipts still apply. Privileged
+Tests, required reviews and result receipts still apply. Review is sized to
+risk, and an independent review is a goal, not a gate: when none can run, the
+brain or the working node reviews the work itself, says it was not independent
+and carries on. Privileged
 security changes, significant irreversible actions, explicit holds and
 person-only approval steps wait for you. A brief never expands your access
 or approves AI-prepared work for you. Name the brief to stop it early; this does

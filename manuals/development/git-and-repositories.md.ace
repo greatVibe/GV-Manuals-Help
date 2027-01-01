@@ -14,4 +14,5 @@ Git tool map, repo_id rules, ff-only pulls, parallel bulk ops, push retry, force
 - Public-safe: placeholders only (my-service, node_example); no unreleased features.
 
 # Change History
+- 2027-01-01 (turn d7b): merge wording: when any audit the card asks for is clean.
 - 2026-10-12: Created.

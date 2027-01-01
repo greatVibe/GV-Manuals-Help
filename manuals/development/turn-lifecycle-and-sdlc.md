@@ -41,8 +41,8 @@ next-step choices with one primary choice. See `../../concepts/what-is-a-gvturn.
 | `pending` | The agent needs a human decision | Choose an option |
 | `in_progress` | Work continues next turn | Continue |
 
-greatVibe also raises a turn to `audit_required` automatically when it made a
-large number of tool calls, even if the agent marked it complete.
+Status follows review evidence. Neither the number of files changed nor the
+number of tool calls raises a card to `audit_required`.
 
 ### Types Used In Development
 
@@ -87,9 +87,9 @@ An `audit_required` card replaces its normal choices with **Audit Now** and
    before the fix.
 4. Marks the source card complete and creates its own card with the findings.
 
-Use audits for anything that ships to production. Tests passing in one runtime
-do not prove behaviour in another; an audit is where a reviewer asks that
-question.
+Use audits for risky changes that ship to production. The next section says how
+much review a change needs. Tests passing in one runtime do not prove behaviour
+in another; an audit is where a reviewer asks that question.
 
 ### How Much Review A Change Gets
 
@@ -142,7 +142,8 @@ to narrow scope, add a requirement or stop a wrong direction early. See
 2. Approve the plan or edit it with steering.
 3. Ask for one step per turn: "Do step 2 of the plan." The plan's step status
    updates as each step lands.
-4. Audit each step that changes three or more files.
+4. Audit each step that changes behaviour. A low-risk step needs only a test
+   that fails on the old code and a check of the diff.
 
 ## Related
 

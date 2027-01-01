@@ -29,4 +29,5 @@ Agents read `overview.md` first, then one chapter.
 - Use placeholders: `my-service`, `node_example`, `/workspace/my-service`.
 
 # Change History
+- 2027-01-01 (turn d7b): overview, turn lifecycle and git chapters no longer imply a file-count or tool-call audit gate or an always-audit step; review is sized to risk (see turn-lifecycle-and-sdlc.md).
 - 2026-10-12: Created the development manual set.

@@ -14,4 +14,5 @@ Entry page of the development manual: model in one minute, dev loop, quick refer
 - Public-safe: placeholders only (my-service, node_example); no unreleased features.
 
 # Change History
+- 2027-01-01 (turn d7b): step 6 and 7 no longer say 3 or more files mark audit_required or that you always audit; status follows review evidence.
 - 2026-10-12: Created.
